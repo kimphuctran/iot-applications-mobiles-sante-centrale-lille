@@ -14,8 +14,8 @@ def intro(n,purpose):
     return md(f'''# Cas {n} — {m['title']}
 ## IoT et applications mobiles pour la santé intelligente
 
-**M2 MIAS · Centrale Lille**  
-**{AUTHOR}**
+**[Master Management de l’intelligence artificielle en santé (MIAS) — Centrale Lille](https://centralelille.fr/formation/masters/master-mias/)**  
+**[Kim Phuc Tran](https://sites.google.com/view/kim-phuc-tran) — ENSAIT – Université de Lille · GEMTEX**
 
 **Objectif —** {purpose}  
 **Durée —** {m['duration']} pour le parcours essentiel ; prolongement facultatif en fin de notebook.

@@ -2,16 +2,17 @@ cff-version: 1.2.0
 message: "Merci de citer ce laboratoire et les sources originales associées aux méthodes utilisées."
 type: software
 title: "IoT et applications mobiles pour la santé intelligente — Laboratoire M2 MIAS"
-version: 1.0.0
+version: 1.1.0
 authors:
   - family-names: Tran
     given-names: Kim Phuc
-    affiliation: "ENSAIT–Université de Lille, GEMTEX"
+    affiliation: "ENSAIT – Université de Lille, GEMTEX"
 repository-code: "https://github.com/kimphuctran/iot-applications-mobiles-sante-centrale-lille"
 url: "https://kimphuctran.github.io/iot-applications-mobiles-sante-centrale-lille/"
 license: MIT
 abstract: >-
-  Cinq simulations pédagogiques et cinq notebooks Python autonomes pour le
+  Cinq simulations pédagogiques et cinq notebooks Python autonomes, disponibles
+  en français et en anglais, pour le
   M2 MIAS à Centrale Lille : acquisition IoMT, validation par personne,
   HCLM et capacité de revue, fédération et contrats FHIR, économie et évaluation.
   Toutes les données sont synthétiques ou hypothétiques. Textes pédagogiques

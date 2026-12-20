@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "course": "IoT et applications mobiles pour la santé intelligente",
   "programme": "M2 MIAS · Centrale Lille",
   "author": "Kim Phuc Tran",
@@ -8,10 +8,110 @@
   "branch": "master",
   "site_url": "https://kimphuctran.github.io/iot-applications-mobiles-sante-centrale-lille/",
   "modules": [
-    {"id":"case-1","number":1,"short_title":"Acquérir","title":"Du capteur à une mesure exploitable","subtitle":"ECG synthétique, paquets, horloges et énergie","duration":"20 min","notebook":"notebooks/01_acquisition_iomt.ipynb","question":"Quel compromis conserve une mesure interprétable sans épuiser le dispositif ?","objective":"Relier fréquence, volume, pertes et autonomie sous des hypothèses explicites."},
-    {"id":"case-2","number":2,"short_title":"Valider","title":"Une performance dépend de sa population","subtitle":"Patients, prévalence, confusion et calibration","duration":"25 min","notebook":"notebooks/02_validation_ia.ipynb","question":"Que signifie une alerte positive lorsque l’événement devient rare ?","objective":"Séparer les personnes et interpréter les métriques avant toute conclusion d’usage."},
-    {"id":"case-3","number":3,"short_title":"Gouverner","title":"HCLM : une action doit rester admissible","subtitle":"Qualité, preuve, autorité et capacité de revue","duration":"20 min","notebook":"notebooks/03_hclm_decision.ipynb","question":"Que reste-t-il possible quand le score est élevé mais la revue indisponible ?","objective":"Distinguer preuve applicable, action autorisée et action réellement exécutable."},
-    {"id":"case-4","number":4,"short_title":"Intégrer","title":"Partager un modèle, préserver le sens des données","subtitle":"Trois centres et un contrat local FHIR R4","duration":"25 min","notebook":"notebooks/04_federation_fhir.ipynb","question":"Que change l’absence d’un centre, et que garantit un contrat de données ?","objective":"Calculer les poids fédérés et contrôler le sens d’une observation échangée."},
-    {"id":"case-5","number":5,"short_title":"Déployer","title":"Un pilote exige des ressources et des preuves","subtitle":"Coût de première année, charge et étapes d’évaluation","duration":"20 min","notebook":"notebooks/05_economie_evaluation.ipynb","question":"Le projet chiffré est-il réalisable par l’équipe réellement disponible ?","objective":"Relier activité, budget, capacité et protocole d’évaluation du parcours."}
-  ]
+    {
+      "id": "case-1",
+      "number": 1,
+      "short_title": "Acquérir",
+      "title": "Du capteur à une mesure exploitable",
+      "subtitle": "ECG synthétique, paquets, horloges et énergie",
+      "duration": "20 min",
+      "notebook": "notebooks/01_acquisition_iomt.ipynb",
+      "question": "Quel compromis conserve une mesure interprétable sans épuiser le dispositif ?",
+      "objective": "Relier fréquence, volume, pertes et autonomie sous des hypothèses explicites.",
+      "notebook_en": "notebooks/en/01_acquisition_iomt.ipynb",
+      "en": {
+        "short_title": "Acquire",
+        "title": "From a sensor to a usable measurement",
+        "subtitle": "Synthetic ECG, packets, clocks and energy",
+        "question": "What trade-off preserves an interpretable measurement without exhausting the device?",
+        "objective": "Relate frequency, volume, losses and battery life under explicit assumptions."
+      }
+    },
+    {
+      "id": "case-2",
+      "number": 2,
+      "short_title": "Valider",
+      "title": "Une performance dépend de sa population",
+      "subtitle": "Patients, prévalence, confusion et calibration",
+      "duration": "25 min",
+      "notebook": "notebooks/02_validation_ia.ipynb",
+      "question": "Que signifie une alerte positive lorsque l’événement devient rare ?",
+      "objective": "Séparer les personnes et interpréter les métriques avant toute conclusion d’usage.",
+      "notebook_en": "notebooks/en/02_validation_ia.ipynb",
+      "en": {
+        "short_title": "Validate",
+        "title": "Performance depends on the population",
+        "subtitle": "Patients, prevalence, confusion and calibration",
+        "question": "What does a positive alert mean when an event becomes rare?",
+        "objective": "Separate people and interpret metrics before drawing conclusions about use."
+      }
+    },
+    {
+      "id": "case-3",
+      "number": 3,
+      "short_title": "Gouverner",
+      "title": "HCLM : une action doit rester admissible",
+      "subtitle": "Qualité, preuve, autorité et capacité de revue",
+      "duration": "20 min",
+      "notebook": "notebooks/03_hclm_decision.ipynb",
+      "question": "Que reste-t-il possible quand le score est élevé mais la revue indisponible ?",
+      "objective": "Distinguer preuve applicable, action autorisée et action réellement exécutable.",
+      "notebook_en": "notebooks/en/03_hclm_decision.ipynb",
+      "en": {
+        "short_title": "Govern",
+        "title": "HCLM: an action must remain admissible",
+        "subtitle": "Quality, evidence, authority and review capacity",
+        "question": "What remains possible when the score is high but review is unavailable?",
+        "objective": "Distinguish applicable evidence, authorised action and action that can actually be performed."
+      }
+    },
+    {
+      "id": "case-4",
+      "number": 4,
+      "short_title": "Intégrer",
+      "title": "Partager un modèle, préserver le sens des données",
+      "subtitle": "Trois centres et un contrat local FHIR R4",
+      "duration": "25 min",
+      "notebook": "notebooks/04_federation_fhir.ipynb",
+      "question": "Que change l’absence d’un centre, et que garantit un contrat de données ?",
+      "objective": "Calculer les poids fédérés et contrôler le sens d’une observation échangée.",
+      "notebook_en": "notebooks/en/04_federation_fhir.ipynb",
+      "en": {
+        "short_title": "Integrate",
+        "title": "Share a model, preserve the meaning of data",
+        "subtitle": "Three centres and a local FHIR R4 contract",
+        "question": "What changes when a centre is absent, and what does a data contract guarantee?",
+        "objective": "Calculate federated weights and check the meaning of an exchanged observation."
+      }
+    },
+    {
+      "id": "case-5",
+      "number": 5,
+      "short_title": "Déployer",
+      "title": "Un pilote exige des ressources et des preuves",
+      "subtitle": "Coût de première année, charge et étapes d’évaluation",
+      "duration": "20 min",
+      "notebook": "notebooks/05_economie_evaluation.ipynb",
+      "question": "Le projet chiffré est-il réalisable par l’équipe réellement disponible ?",
+      "objective": "Relier activité, budget, capacité et protocole d’évaluation du parcours.",
+      "notebook_en": "notebooks/en/05_economie_evaluation.ipynb",
+      "en": {
+        "short_title": "Deploy",
+        "title": "A pilot requires resources and evidence",
+        "subtitle": "First-year cost, workload and evaluation stages",
+        "question": "Is the costed project feasible for the team that is actually available?",
+        "objective": "Connect activity, budget, capacity and a care-pathway evaluation protocol."
+      }
+    }
+  ],
+  "languages": [
+    "fr",
+    "en"
+  ],
+  "default_language": "fr",
+  "course_en": "IoT and Mobile Applications for Smart Healthcare",
+  "programme_full": "Master Management de l’intelligence artificielle en santé (MIAS) — Centrale Lille",
+  "programme_en": "Management of Artificial Intelligence in Healthcare — MIAS Master’s, Centrale Lille",
+  "programme_url": "https://centralelille.fr/formation/masters/master-mias/",
+  "instructor_url": "https://sites.google.com/view/kim-phuc-tran"
 }

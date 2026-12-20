@@ -1,8 +1,12 @@
 # IoT et applications mobiles pour la santé intelligente
 
-## Laboratoire pédagogique · M2 MIAS · Centrale Lille
+**Français** · [English](README_EN.md)
 
-**Kim Phuc Tran — ENSAIT–Université de Lille · GEMTEX**
+## Laboratoire pédagogique · Master MIAS · Centrale Lille
+
+**[Master Management de l’intelligence artificielle en santé (MIAS) — Centrale Lille](https://centralelille.fr/formation/masters/master-mias/)**
+
+Cours conçu et enseigné par **[Kim Phuc Tran](https://sites.google.com/view/kim-phuc-tran)** — **ENSAIT – Université de Lille · GEMTEX**. Le laboratoire relie ses recherches en IA industrielle, apprentissage centré sur l’humain, explicabilité, apprentissage fédéré et aide à la décision aux questions de projet rencontrées en santé.
 
 Cinq ateliers interactifs relient le signal, le modèle, la décision et le projet.
 Chaque atelier propose des paramètres modifiables, des résultats calculés, un
@@ -14,6 +18,20 @@ constitue une décision de soin, une performance clinique ou une réplication
 revendiquée des publications citées. N'introduisez aucune donnée de patient.
 
 [Ouvrir le laboratoire](https://kimphuctran.github.io/iot-applications-mobiles-sante-centrale-lille/) · [Programme officiel MIAS](https://centralelille.fr/formation/masters/master-mias/)
+
+## Choisir la langue
+
+Le sélecteur **Langue** propose le français et l’anglais. Il conserve les
+paramètres des cinq cas, la réponse saisie, le cas actif et les rubriques d’aide
+ouvertes. Les libellés, graphiques, méthodes, descriptions d’accessibilité,
+catalogues et textes des exports suivent la langue choisie. Les calculs restent
+communs. Les titres originaux des livres et les liens sources sont conservés.
+
+[Version française](https://kimphuctran.github.io/iot-applications-mobiles-sante-centrale-lille/?lang=fr) · [English version](https://kimphuctran.github.io/iot-applications-mobiles-sante-centrale-lille/?lang=en)
+
+Pour partager un cas anglais : `?lang=en#case-N`. Le choix de langue reste dans
+l’URL ; les paramètres et réponses restent uniquement dans la mémoire de
+l’onglet. Les cinq notebooks anglais autonomes sont dans `notebooks/en/`.
 
 ## Les cinq cas
 
@@ -92,14 +110,18 @@ GitHub et sources externes s'ouvrent à la demande.
 - `data/module_index.json` : métadonnées communes, ancres, chemins de notebooks,
   dépôt et branche **master**. L'interface et le générateur de notebooks lisent ce fichier.
 - `assets/models.js` : calculs purs, indépendants du navigateur.
-- `assets/lab.js` et `assets/lab.css` : contrôles, graphiques et interface accessible.
-- `notebooks/` : cinq notebooks standards, autonomes, avec sorties exécutées.
+- `assets/content.js` : contenu pédagogique français.
+- `assets/i18n.js` : traductions anglaises explicites et textes bilingues de la page.
+- `assets/lab.js` et `assets/lab.css` : contrôles, graphiques, choix de langue et interface accessible.
+- `notebooks/` et `notebooks/en/` : notebooks français et anglais autonomes, avec sorties exécutées.
 - `data/books_catalogue.json` : notices publiques d'ouvrages, statuts distincts et liens.
 - `law/legal.json` : repères juridiques datés et sources publiques ; à réexaminer avant déploiement.
 - `tools/build_notebooks.py` : régénération des notebooks à partir des textes et code sources.
 - `tools/execute_notebooks.py` : exécution Python locale des cellules ordinaires,
   avec capture des textes, tableaux et figures, sans ouvrir de noyau réseau.
 - `tests/models.test.js` : tests des unités et cas limites numériques.
+- `tests/i18n.test.js` : couverture des traductions, métadonnées et conservation de l’état lors du changement de langue.
+- `tools/translate_notebooks_en.py` et `tools/execute_notebooks_en.py` : construction et exécution des cinq versions anglaises.
 
 Les pages de catalogue sont repliables et ne distribuent aucun manuscrit.
 Les statuts « publié », « sous presse » ou « en préparation » restent visibles.
@@ -108,9 +130,10 @@ Les contenus de tiers conservent leurs licences propres.
 ## Vérification
 
 ```bash
-node --test tests/models.test.js
+npm test
 python -m pip install -r requirements.txt
 python tools/execute_notebooks.py
+python tools/execute_notebooks_en.py
 ```
 
 Les tests ciblent les risques numériques utiles : capacité nulle, aucun
@@ -123,6 +146,7 @@ Pour reconstruire les notebooks après une modification de leur source :
 ```bash
 python tools/build_notebooks.py
 python tools/execute_notebooks.py
+python tools/execute_notebooks_en.py
 ```
 
 Les paramètres peuvent être modifiés sans importer GitHub. Les assertions

@@ -35,7 +35,14 @@
       "year": 2022,
       "url": "https://link.springer.com/book/10.1007/978-3-030-83819-5",
       "description": "Expliquer surveillance dans le temps, fausses alertes et délai de détection.",
-      "category": "Publié"
+      "category": "Publié",
+      "description_en": "Explain monitoring over time, false alarms and detection delay.",
+      "question_en": "Compare a one-off fluctuation with persistent drift without turning it into a clinical threshold.",
+      "relevance_en": "Explain monitoring over time, false alarms and detection delay.",
+      "status_en": "Published",
+      "category_en": "Published",
+      "clinical_transfer_note_en": "Teaching transfer requires evaluation for its medical use; industrial cases and simulations do not demonstrate clinical validation.",
+      "citation_en": "Kim Phuc Tran (ed.). (2022). Control Charts and Machine Learning for Anomaly Detection in Manufacturing. Springer. https://doi.org/10.1007/978-3-030-83819-5"
     },
     {
       "id": "B02",
@@ -63,7 +70,14 @@
       "year": 2022,
       "url": "https://www.routledge.com/Machine-Learning-and-Probabilistic-Graphical-Models-for-Decision-Support/Tran/p/book/9781032039480",
       "description": "Introduire incertitude, dépendance entre observations et valeur d’une mesure supplémentaire.",
-      "category": "Publié"
+      "category": "Publié",
+      "description_en": "Introduce uncertainty, dependence between observations and the value of an additional measurement.",
+      "question_en": "Why do two highly correlated measurements not double the available evidence?",
+      "relevance_en": "Introduce uncertainty, dependence between observations and the value of an additional measurement.",
+      "status_en": "Published",
+      "category_en": "Published",
+      "clinical_transfer_note_en": "Teaching transfer requires evaluation for its medical use; industrial cases and simulations do not demonstrate clinical validation.",
+      "citation_en": "Kim Phuc Tran (ed.). (2022). Machine Learning and Probabilistic Graphical Models for Decision Support Systems. CRC Press. https://doi.org/10.1201/9781003189886"
     },
     {
       "id": "B03",
@@ -91,7 +105,14 @@
       "year": 2023,
       "url": "https://link.springer.com/book/10.1007/978-3-031-30510-8",
       "description": "Relier acquisition, IA et décision dans un système réel, en explicitant les limites du transfert industrie–santé.",
-      "category": "Publié"
+      "category": "Publié",
+      "description_en": "Connect acquisition, AI and decisions in a real system, making the limits of transfer from industry to healthcare explicit.",
+      "question_en": "Draw the chain from a measurement to an action, then assign each responsibility.",
+      "relevance_en": "Connect acquisition, AI and decisions in a real system, making the limits of transfer from industry to healthcare explicit.",
+      "status_en": "Published",
+      "category_en": "Published",
+      "clinical_transfer_note_en": "Teaching transfer requires evaluation for its medical use; industrial cases and simulations do not demonstrate clinical validation.",
+      "citation_en": "Kim Phuc Tran (ed.). (2023). Artificial Intelligence for Smart Manufacturing: Methods, Applications, and Challenges. Springer. https://doi.org/10.1007/978-3-031-30510-8"
     },
     {
       "id": "B04",
@@ -122,7 +143,14 @@
       "year": 2024,
       "url": "https://link.springer.com/book/10.1007/978-3-031-53028-9",
       "description": "Comprendre disponibilité, communications IoT et continuité du service.",
-      "category": "Publié"
+      "category": "Publié",
+      "description_en": "Understand availability, IoT communications and service continuity.",
+      "question_en": "Compare isolated losses with a long outage that has the same average loss rate.",
+      "relevance_en": "Understand availability, IoT communications and service continuity.",
+      "status_en": "Published",
+      "category_en": "Published",
+      "clinical_transfer_note_en": "Teaching transfer requires evaluation for its medical use; industrial cases and simulations do not demonstrate clinical validation.",
+      "citation_en": "Kim Phuc Tran, Shujun Li, Cédric Heuchenne, Thu Huong Truong (ed.). (2024). The Seventh International Conference on Safety and Security with IoT: SaSeIoT 2023. Springer. https://doi.org/10.1007/978-3-031-53028-9"
     },
     {
       "id": "B05",
@@ -150,7 +178,14 @@
       "year": 2024,
       "url": "https://link.springer.com/book/10.1007/978-3-031-71495-5",
       "description": "Étudier les dispositifs portés, les défaillances communes et la différence entre précision et sûreté.",
-      "category": "Publié"
+      "category": "Publié",
+      "description_en": "Study wearables, common failures and the difference between accuracy and safety.",
+      "question_en": "Do two sensors count as independent sources if they share the same contact defect?",
+      "relevance_en": "Study wearables, common failures and the difference between accuracy and safety.",
+      "status_en": "Published",
+      "category_en": "Published",
+      "clinical_transfer_note_en": "Teaching transfer requires evaluation for its medical use; industrial cases and simulations do not demonstrate clinical validation.",
+      "citation_en": "Kim Phuc Tran (ed.). (2024). Artificial Intelligence for Safety and Reliability Engineering: Methods, Applications, and Challenges. Springer. https://doi.org/10.1007/978-3-031-71495-5"
     },
     {
       "id": "B06",
@@ -179,7 +214,14 @@
       "year": 2025,
       "url": "https://www.routledge.com/Computational-Techniques-for-Smart-Manufacturing-in-Industry-50-Methods-and-Applications/Tran-He/p/book/9781032506203",
       "description": "Transférer les principes de simulation, de contraintes de ressources et de séries IoT vers un service connecté.",
-      "category": "Publié"
+      "category": "Publié",
+      "description_en": "Apply principles of simulation, resource constraints and IoT time series to a connected service.",
+      "question_en": "Compare two ways of organising review when staff availability is limited.",
+      "relevance_en": "Apply principles of simulation, resource constraints and IoT time series to a connected service.",
+      "status_en": "Published",
+      "category_en": "Published",
+      "clinical_transfer_note_en": "Teaching transfer requires evaluation for its medical use; industrial cases and simulations do not demonstrate clinical validation.",
+      "citation_en": "Kim Phuc Tran, Zhenglei He (ed.). (2025). Computational Techniques for Smart Manufacturing in Industry 5.0: Methods and Applications. CRC Press. https://doi.org/10.1201/9781003399322"
     },
     {
       "id": "B07",
@@ -208,7 +250,14 @@
       "year": 2026,
       "url": "https://link.springer.com/book/10.1007/978-3-032-14055-5",
       "description": "Mettre les méthodes d’IA responsable en relation avec des applications médicales et des services humains.",
-      "category": "Publié"
+      "category": "Publié",
+      "description_en": "Relate responsible AI methods to medical applications and human services.",
+      "question_en": "What additional evidence would be needed before deploying a study in a hospital?",
+      "relevance_en": "Relate responsible AI methods to medical applications and human services.",
+      "status_en": "Published",
+      "category_en": "Published",
+      "clinical_transfer_note_en": "Conceptual or methodological reading; the book alone is not used to claim a clinical effect.",
+      "citation_en": "Sébastien Thomassey, Kim-Phuc Tran, Frédéric Vanderhaegen, Tsan-Ming Choi (ed.). (2026). Responsible Artificial Intelligence and Data Science: First EAI International Conference, RAIDS 2024, Danang, Vietnam, October 22–24, 2024, Proceedings. Springer Cham. https://doi.org/10.1007/978-3-032-14055-5"
     },
     {
       "id": "B08",
@@ -236,7 +285,14 @@
       "year": 2026,
       "url": "https://link.springer.com/book/10.1007/978-3-032-13657-2",
       "description": "Distinguer anomalie, explication du score et interprétation clinique.",
-      "category": "Publié"
+      "category": "Publié",
+      "description_en": "Distinguish an anomaly, an explanation of the score and a clinical interpretation.",
+      "question_en": "Does an unusual signal come from the person, their movement or the sensor?",
+      "relevance_en": "Distinguish an anomaly, an explanation of the score and a clinical interpretation.",
+      "status_en": "Published",
+      "category_en": "Published",
+      "clinical_transfer_note_en": "Teaching transfer requires evaluation for its medical use; industrial cases and simulations do not demonstrate clinical validation.",
+      "citation_en": "Kim Phuc Tran (ed.). (2026). Human-Centered Explainable Anomaly Detection for Smart Manufacturing in Industry 5.0: Theories, Applications and Case Studies. Springer. https://doi.org/10.1007/978-3-032-13657-2"
     },
     {
       "id": "B09",
@@ -258,7 +314,14 @@
       "year": null,
       "url": "https://sites.google.com/view/kim-phuc-tran/",
       "description": "Organiser le parcours mesure → preuve → décision → gouvernance, avec autorité et moyens réels de reprise.",
-      "category": "Sous presse selon l’auteur"
+      "category": "Sous presse selon l’auteur",
+      "description_en": "Organise measurement → evidence → decision → governance, with authority and practical recovery options.",
+      "question_en": "Do an unreliable measurement or an unavailable team still permit the same action?",
+      "relevance_en": "Organise measurement → evidence → decision → governance, with authority and practical recovery options.",
+      "status_en": "In press, as reported by the author",
+      "category_en": "In press, as reported by the author",
+      "clinical_transfer_note_en": "Conceptual or methodological reading; the book alone is not used to claim a clinical effect.",
+      "citation_en": "Kim Phuc Tran. (in press, as reported by the author). Human-Centered Learning Mechanics: Control, Calibration and Governed Action for Industrial AI Decision Systems. Springer Nature."
     },
     {
       "id": "B10",
@@ -285,7 +348,14 @@
       "year": 2027,
       "url": "https://sites.google.com/view/kim-phuc-tran/",
       "description": "Comprendre ce que l’étudiant ou le soignant sait encore faire lorsque l’assistance disparaît.",
-      "category": "À paraître en 2027, annoncé par l’auteur"
+      "category": "À paraître en 2027, annoncé par l’auteur",
+      "description_en": "Understand what a student or care professional can still do when assistance is removed.",
+      "question_en": "After three assisted responses, solve a new case without help and explain the reasoning.",
+      "relevance_en": "Understand what a student or care professional can still do when assistance is removed.",
+      "status_en": "Forthcoming in 2027, as announced by the author",
+      "category_en": "Forthcoming in 2027, as announced by the author",
+      "clinical_transfer_note_en": "Teaching transfer requires evaluation for its medical use; industrial cases and simulations do not demonstrate clinical validation.",
+      "citation_en": "Kim Phuc Tran. (forthcoming, 2027). Human–AI Co-Adaptation: Cognitive Autonomy, Psychological Well-Being, and Protective AI. Springer."
     },
     {
       "id": "B11",
@@ -312,7 +382,14 @@
       "year": 2027,
       "url": "https://sites.google.com/view/kim-phuc-tran/",
       "description": "Relier apprentissage fédéré, explications et connaissances physiques à la fiabilité du système.",
-      "category": "À paraître en 2027, annoncé par l’auteur"
+      "category": "À paraître en 2027, annoncé par l’auteur",
+      "description_en": "Connect federated learning, explanations and physical knowledge to system reliability.",
+      "question_en": "Compare a shared model and a local model when an institution’s conditions change.",
+      "relevance_en": "Connect federated learning, explanations and physical knowledge to system reliability.",
+      "status_en": "Forthcoming in 2027, as announced by the author",
+      "category_en": "Forthcoming in 2027, as announced by the author",
+      "clinical_transfer_note_en": "Teaching transfer requires evaluation for its medical use; industrial cases and simulations do not demonstrate clinical validation.",
+      "citation_en": "Kim Phuc Tran (ed.). (forthcoming, 2027). Reliable AI Systems: Federated, Explainable, and Physics-informed Intelligence. Springer."
     },
     {
       "id": "B12",
@@ -339,7 +416,14 @@
       "year": 2027,
       "url": "https://sites.google.com/view/kim-phuc-tran/",
       "description": "Prolonger la lecture des applications de l’IA responsable en santé, éducation et société.",
-      "category": "À paraître en 2027, annoncé par l’auteur"
+      "category": "À paraître en 2027, annoncé par l’auteur",
+      "description_en": "Extend the reading of responsible AI applications in healthcare, education and society.",
+      "question_en": "Compare the validation domain of a method with the domain of a proposed medical use.",
+      "relevance_en": "Extend the reading of responsible AI applications in healthcare, education and society.",
+      "status_en": "Forthcoming in 2027, as announced by the author",
+      "category_en": "Forthcoming in 2027, as announced by the author",
+      "clinical_transfer_note_en": "Conceptual or methodological reading; the book alone is not used to claim a clinical effect.",
+      "citation_en": "Sébastien Thomassey, Kim Duc Tran, Frédéric Vanderhaegen, Kim-Phuc Tran (ed.). (forthcoming, 2027). Responsible Artificial Intelligence and Data Science: Second EAI International Conference, RAIDS 2026, Danang, Vietnam, March 10–12, 2026, Proceedings. Springer."
     },
     {
       "id": "B13",
@@ -361,7 +445,14 @@
       "year": null,
       "url": "https://github.com/kimphuctran/cybersecurity-engineering-for-ai-systems",
       "description": "Définir l’autorité, l’intégrité des données, les changements autorisés et la reprise d’un service connecté.",
-      "category": "Sous presse selon le catalogue et le dépôt de l’auteur"
+      "category": "Sous presse selon le catalogue et le dépôt de l’auteur",
+      "description_en": "Define authority, data integrity, authorised changes and recovery of a connected service.",
+      "question_en": "After a disconnection, what evidence allows the service to resume?",
+      "relevance_en": "Define authority, data integrity, authorised changes and recovery of a connected service.",
+      "status_en": "In press, according to the author’s catalogue and repository",
+      "category_en": "In press, according to the author’s catalogue and repository",
+      "clinical_transfer_note_en": "Conceptual or methodological reading; the book alone is not used to claim a clinical effect.",
+      "citation_en": "Kim Phuc Tran. (in press, as reported by the author). Cybersecurity Engineering of AI Systems in Industrial Applications. Elsevier."
     },
     {
       "id": "B14",
@@ -383,7 +474,14 @@
       "year": null,
       "url": "https://sites.google.com/view/kim-phuc-tran/",
       "description": "Apprendre à décrire une tâche, vérifier une solution et expliquer un résultat sans dépendre de l’assistant.",
-      "category": "Accepté pour publication selon les documents de l’auteur"
+      "category": "Accepté pour publication selon les documents de l’auteur",
+      "description_en": "Learn to describe a task, verify a solution and explain a result without depending on an assistant.",
+      "question_en": "Write the packet-processing rule before programming or asking for help.",
+      "relevance_en": "Learn to describe a task, verify a solution and explain a result without depending on an assistant.",
+      "status_en": "Accepted for publication, according to the author’s documents",
+      "category_en": "Accepted for publication, according to the author’s documents",
+      "clinical_transfer_note_en": "Conceptual or methodological reading; the book alone is not used to claim a clinical effect.",
+      "citation_en": "Kim Phuc Tran. (n.d., accepted for publication, according to the author’s documents). Algorithmic Thinking in the Age of Generative AI: From Real-World Problems to Responsible Computational Solutions. Springer Nature (announced)."
     },
     {
       "id": "B15",
@@ -405,7 +503,14 @@
       "year": null,
       "url": "https://sites.google.com/view/kim-phuc-tran/",
       "description": "Évaluer valeur d’usage, coûts complets, organisation et décision d’investissement dans une application de santé.",
-      "category": "Proposition acceptée; livre non publié"
+      "category": "Proposition acceptée; livre non publié",
+      "description_en": "Evaluate practical value, total costs, organisation and investment decisions for a healthcare application.",
+      "question_en": "What does a device cost when review hours, training and maintenance are included?",
+      "relevance_en": "Evaluate practical value, total costs, organisation and investment decisions for a healthcare application.",
+      "status_en": "Proposal accepted; book not published",
+      "category_en": "Proposal accepted; book not published",
+      "clinical_transfer_note_en": "Conceptual or methodological reading; the book alone is not used to claim a clinical effect.",
+      "citation_en": "Kim Phuc Tran. (n.d., proposal accepted; book not published). Artificial Intelligence for Business, Innovation and Strategy: Decisions, Investment and Value Creation. Springer (proposal)."
     },
     {
       "id": "B16",
@@ -429,7 +534,14 @@
       "year": null,
       "url": "https://sites.google.com/view/kim-phuc-tran/",
       "description": "Étudier qui possède l’autorité de vérifier et de contester les décisions dans une organisation.",
-      "category": "Sous évaluation selon l’auteur"
+      "category": "Sous évaluation selon l’auteur",
+      "description_en": "Study who has the authority to check and challenge decisions within an organisation.",
+      "question_en": "Who is trained, available and authorised to examine alerts in a care team?",
+      "relevance_en": "Study who has the authority to check and challenge decisions within an organisation.",
+      "status_en": "Under review, as reported by the author",
+      "category_en": "Under review, as reported by the author",
+      "clinical_transfer_note_en": "Conceptual or methodological reading; the book alone is not used to claim a clinical effect.",
+      "citation_en": "Nguyen Anh Luong, Laëtitia Roux, Kim Phuc Tran. (n.d., under review, as reported by the author). Governing Artificial Intelligence in Human Resource Management: Theoretical Foundations and Research Methods. Springer Nature (submission)."
     },
     {
       "id": "B17",
@@ -451,7 +563,14 @@
       "year": null,
       "url": "https://sites.google.com/view/kim-phuc-tran/",
       "description": "Distinguer confiance ressentie, performance observée, raisonnement autonome et effets répétés de l’assistance.",
-      "category": "Manuscrit soumis à évaluation selon l’auteur"
+      "category": "Manuscrit soumis à évaluation selon l’auteur",
+      "description_en": "Distinguish perceived trust, observed performance, independent reasoning and repeated effects of assistance.",
+      "question_en": "Does a convincing answer improve the ability to detect an error in the next case?",
+      "relevance_en": "Distinguish perceived trust, observed performance, independent reasoning and repeated effects of assistance.",
+      "status_en": "Manuscript submitted for review, as reported by the author",
+      "category_en": "Manuscript submitted for review, as reported by the author",
+      "clinical_transfer_note_en": "Conceptual or methodological reading; the book alone is not used to claim a clinical effect.",
+      "citation_en": "Kim Phuc Tran. (2026-12, manuscript submitted for review, as reported by the author). Psychology in the Age of Artificial Intelligence: Historical Foundations, Comparative Evidence and Human–AI Interaction. Springer Nature (submission)."
     },
     {
       "id": "B18",
@@ -475,7 +594,14 @@
       "year": null,
       "url": "https://sites.google.com/view/kim-phuc-tran/",
       "description": "Construire des activités où l’étudiant formule son raisonnement, reçoit une aide et vérifie son transfert.",
-      "category": "Proposition soumise; acceptation non établie"
+      "category": "Proposition soumise; acceptation non établie",
+      "description_en": "Build activities where students formulate reasoning, receive assistance and test transfer.",
+      "question_en": "After a demonstration, solve a related problem without reusing the displayed answer.",
+      "relevance_en": "Build activities where students formulate reasoning, receive assistance and test transfer.",
+      "status_en": "Proposal submitted; acceptance not established",
+      "category_en": "Proposal submitted; acceptance not established",
+      "clinical_transfer_note_en": "Conceptual or methodological reading; the book alone is not used to claim a clinical effect.",
+      "citation_en": "Kim Duc Tran, Nguyen Thi Anh Dao, Kim Phuc Tran. (2026-11, proposal submitted; acceptance not established). Human-Centered Education in the Age of Artificial Intelligence: Philosophy, Cognitive Friction, Pedagogy and University Governance. Springer (proposal)."
     },
     {
       "id": "B19",
@@ -496,7 +622,14 @@
       "year": null,
       "url": "https://sites.google.com/view/kim-phuc-tran/",
       "description": "Distinguer incertitude des données, erreur numérique et variation d’une simulation.",
-      "category": "Manuscrit soumis en 2026 selon l’auteur"
+      "category": "Manuscrit soumis en 2026 selon l’auteur",
+      "description_en": "Distinguish data uncertainty, numerical error and variation in a simulation.",
+      "question_en": "Does a difference between two scores come from the model, the data or a random draw?",
+      "relevance_en": "Distinguish data uncertainty, numerical error and variation in a simulation.",
+      "status_en": "Manuscript submitted in 2026, as reported by the author",
+      "category_en": "Manuscript submitted in 2026, as reported by the author",
+      "clinical_transfer_note_en": "Conceptual or methodological reading; the book alone is not used to claim a clinical effect.",
+      "citation_en": "Kim Phuc Tran. (2026, manuscript submitted in 2026, as reported by the author). Statistical Computing: Numerical Methods, Simulation, and Applications."
     },
     {
       "id": "B20",
@@ -517,7 +650,14 @@
       "year": null,
       "url": "https://sites.google.com/view/kim-phuc-tran/",
       "description": "Relier mesure de qualité, analyse des causes et vérification d’une amélioration du service.",
-      "category": "Proposition soumise en 2026 selon l’auteur"
+      "category": "Proposition soumise en 2026 selon l’auteur",
+      "description_en": "Connect quality measurement, cause analysis and verification of service improvement.",
+      "question_en": "How can a new workflow be shown to reduce data loss without increasing workload?",
+      "relevance_en": "Connect quality measurement, cause analysis and verification of service improvement.",
+      "status_en": "Proposal submitted in 2026, as reported by the author",
+      "category_en": "Proposal submitted in 2026, as reported by the author",
+      "clinical_transfer_note_en": "Conceptual or methodological reading; the book alone is not used to claim a clinical effect.",
+      "citation_en": "Kim Phuc Tran. (n.d., proposal submitted in 2026, as reported by the author). Next-Generation Six Sigma: Foundations, Applications, and Quality Improvement in the AI Era."
     },
     {
       "id": "B21",
@@ -537,7 +677,14 @@
       "year": null,
       "url": null,
       "description": "Quantifier capacité, allocation de ressources et conséquences de décisions répétées.",
-      "category": "Manuscrit d’auteur; acceptation non établie"
+      "category": "Manuscrit d’auteur; acceptation non établie",
+      "description_en": "Quantify capacity, resource allocation and consequences of repeated decisions.",
+      "question_en": "How should limited review time be allocated across different requests?",
+      "relevance_en": "Quantify capacity, resource allocation and consequences of repeated decisions.",
+      "status_en": "Author manuscript; acceptance not established",
+      "category_en": "Author manuscript; acceptance not established",
+      "clinical_transfer_note_en": "Conceptual or methodological reading; the book alone is not used to claim a clinical effect.",
+      "citation_en": "Kim Phuc Tran. (2026-11-01, author manuscript; acceptance not established). Computational Economics and Management Science: Explainable Models, Human-Centered Learning, and Responsible Decisions."
     },
     {
       "id": "B22",
@@ -558,7 +705,14 @@
       "year": null,
       "url": null,
       "description": "Comprendre continuité, stocks, capacités et dépendances matérielles d’un service connecté.",
-      "category": "Manuscrit et proposition préparés; acceptation non établie"
+      "category": "Manuscrit et proposition préparés; acceptation non établie",
+      "description_en": "Understand continuity, inventories, capacity and material dependencies of a connected service.",
+      "question_en": "What happens to the service if batteries, replacement sensors or staff are unavailable?",
+      "relevance_en": "Understand continuity, inventories, capacity and material dependencies of a connected service.",
+      "status_en": "Manuscript and proposal prepared; acceptance not established",
+      "category_en": "Manuscript and proposal prepared; acceptance not established",
+      "clinical_transfer_note_en": "Conceptual or methodological reading; the book alone is not used to claim a clinical effect.",
+      "citation_en": "Kim Phuc Tran. (2026-11-28, manuscript and proposal prepared; acceptance not established). Supply Chain Engineering with Artificial Intelligence: Foundations, Optimization, Trustworthy Learning, and Sequential Decision-Making. Science Publishers / CRC Press (proposal)."
     },
     {
       "id": "B23",
@@ -579,7 +733,14 @@
       "year": null,
       "url": null,
       "description": "Rendre visible le travail humain qui vérifie, corrige et assume les suites d’une sortie d’IA.",
-      "category": "Manuscrit et proposition; étape éditoriale ultérieure non confirmée"
+      "category": "Manuscrit et proposition; étape éditoriale ultérieure non confirmée",
+      "description_en": "Make visible the human work that checks, corrects and takes responsibility for the consequences of AI outputs.",
+      "question_en": "If the software corrects itself, who retains the duty to verify and the time needed to do so?",
+      "relevance_en": "Make visible the human work that checks, corrects and takes responsibility for the consequences of AI outputs.",
+      "status_en": "Manuscript and proposal; later editorial stage not confirmed",
+      "category_en": "Manuscript and proposal; later editorial stage not confirmed",
+      "clinical_transfer_note_en": "Conceptual or methodological reading; the book alone is not used to claim a clinical effect.",
+      "citation_en": "Kim Phuc Tran. (2026-12-03, manuscript and proposal; later editorial stage not confirmed). Correcting AI Outputs in Organizations: Automated Repair, Verification Authority and Career Mobility. SpringerBriefs in Sociology (proposal)."
     },
     {
       "id": "B24",
@@ -590,17 +751,24 @@
       "role": "author",
       "publisher": "SpringerBriefs in Philosophy (proposition)",
       "status": "proposal_prepared",
-      "status_fr": "Manuscrit et proposition de décembre2026; acceptation non établie",
+      "status_fr": "Manuscrit et proposition de décembre 2026; acceptation non établie",
       "mias_sessions": "CM3",
       "relevance_fr": "Examiner autonomie, dépendance, contestation et responsabilités envers les personnes concernées.",
       "question_fr": "Un bouton de validation donne-t-il une possibilité réelle de changer la décision ?",
       "clinical_transfer_note": "Lecture conceptuelle ou méthodologique; aucun effet clinique n’est revendiqué à partir du seul ouvrage.",
-      "citation_fr": "Kim Phuc Tran. (2026-12-05, manuscrit et proposition de décembre2026; acceptation non établie). Human Agency in the Age of Artificial Intelligence: World Philosophy and the Ethics of Accountable Learning. SpringerBriefs in Philosophy (proposition).",
+      "citation_fr": "Kim Phuc Tran. (2026-12-05, manuscrit et proposition de décembre 2026; acceptation non établie). Human Agency in the Age of Artificial Intelligence: World Philosophy and the Ethics of Accountable Learning. SpringerBriefs in Philosophy (proposition).",
       "title": "Human Agency in the Age of Artificial Intelligence: World Philosophy and the Ethics of Accountable Learning",
       "year": null,
       "url": null,
       "description": "Examiner autonomie, dépendance, contestation et responsabilités envers les personnes concernées.",
-      "category": "Manuscrit et proposition de décembre2026; acceptation non établie"
+      "category": "Manuscrit et proposition de décembre 2026; acceptation non établie",
+      "description_en": "Examine autonomy, dependence, challenge and responsibilities towards affected people.",
+      "question_en": "Does an approval button provide a real opportunity to change the decision?",
+      "relevance_en": "Examine autonomy, dependence, challenge and responsibilities towards affected people.",
+      "status_en": "Manuscript and proposal from December 2026; acceptance not established",
+      "category_en": "Manuscript and proposal from December 2026; acceptance not established",
+      "clinical_transfer_note_en": "Conceptual or methodological reading; the book alone is not used to claim a clinical effect.",
+      "citation_en": "Kim Phuc Tran. (2026-12-05, manuscript and proposal from december 2026; acceptance not established). Human Agency in the Age of Artificial Intelligence: World Philosophy and the Ethics of Accountable Learning. SpringerBriefs in Philosophy (proposal)."
     },
     {
       "id": "B25",
@@ -621,7 +789,14 @@
       "year": null,
       "url": "https://github.com/kimphuctran/explainable-ai-by-design",
       "description": "Comprendre la différence entre une explication ajoutée après calcul et des composantes interprétables intégrées au modèle.",
-      "category": "Manuscrit d’auteur; acceptation non établie"
+      "category": "Manuscrit d’auteur; acceptation non établie",
+      "description_en": "Understand the difference between a post-hoc explanation and interpretable components built into a model.",
+      "question_en": "What does each displayed contribution mean, and under which assumptions does it remain interpretable?",
+      "relevance_en": "Understand the difference between a post-hoc explanation and interpretable components built into a model.",
+      "status_en": "Author manuscript; acceptance not established",
+      "category_en": "Author manuscript; acceptance not established",
+      "clinical_transfer_note_en": "Conceptual or methodological reading; the book alone is not used to claim a clinical effect.",
+      "citation_en": "Kim Phuc Tran. (2026-12-20, author manuscript; acceptance not established). Explainable AI by Design: Statistical and Geometric Foundations."
     },
     {
       "id": "B26",
@@ -641,7 +816,15 @@
       "year": null,
       "url": null,
       "description": "Évaluer le coût de vérification, l’allocation d’expertise et la distribution des gains d’une technologie.",
-      "category": "Manuscrit d’auteur; acceptation non établie"
+      "category": "Manuscrit d’auteur; acceptation non établie",
+      "description_en": "Evaluate verification cost, expertise allocation and the distribution of a technology’s gains.",
+      "question_en": "Does cheaper prediction reduce the total cost of a healthcare service?",
+      "relevance_en": "Evaluate verification cost, expertise allocation and the distribution of a technology’s gains.",
+      "status_en": "Author manuscript; acceptance not established",
+      "category_en": "Author manuscript; acceptance not established",
+      "clinical_transfer_note_en": "Conceptual or methodological reading; the book alone is not used to claim a clinical effect.",
+      "citation_en": "Kim Phuc Tran. (2026-12-03, author manuscript; acceptance not established). Economics in the Age of Artificial Intelligence: From Classical Economic Thought to Human-Centered Intelligent Economies."
     }
-  ]
+  ],
+  "scope_en": "26 titles identified in Kim Phuc Tran’s catalogue and sources; editorial status is stated separately."
 }

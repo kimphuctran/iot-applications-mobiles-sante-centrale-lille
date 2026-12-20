@@ -17,3 +17,16 @@
  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
  @media print{.topbar,.hero-card,.case-tabs,.controls,.export-bar,.button,.reflection textarea,footer{display:none!important}.lab-panel[hidden]{display:block!important}.lab-panel{break-before:page;border:0;box-shadow:none}.panel-body{display:block}.hero{padding:0}body{background:white}.results{padding:10px}.resource-section{break-before:page}.chart-card{break-inside:avoid}}
 }
+
+/* Language choice and the official course context. */
+@layer layout {
+ .header-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap;justify-content:flex-end}
+ .language-control{display:flex;align-items:center;gap:8px;font-size:.78rem;color:var(--muted)}
+ .language-control select{width:auto;min-width:100px;padding:7px 10px;font-size:.85rem}
+ .programme{max-width:680px;font-size:.88rem;line-height:1.55;margin-top:22px}
+ .programme-translation{display:block;color:var(--muted);font-size:.84rem;margin-top:4px}
+ .author>a{width:fit-content}.author{gap:2px}
+ @media(max-width:1000px){.topbar{flex-wrap:wrap}.header-actions{gap:18px}}
+ @media(max-width:760px){.header-actions{width:100%;justify-content:space-between;gap:12px}.topbar nav{gap:16px}.language-control{margin-left:auto}}
+ @media(max-width:440px){.header-actions nav{width:auto;flex-wrap:wrap;gap:13px}.language-control{width:100%;margin-left:0;justify-content:flex-end}}
+}
