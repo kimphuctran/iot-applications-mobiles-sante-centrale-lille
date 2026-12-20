@@ -1,0 +1,466 @@
+{
+  "as_of": "2026-12-20",
+  "notice": "Repères pédagogiques, à réexaminer avant déploiement et selon la destination du système.",
+  "items": [
+    {
+      "id": "OMNIBUS",
+      "title": "Règlement (UE) 2026/1744 — Digital Omnibus on AI",
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj?locale=fr",
+      "source_type": "legislation",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "Art. 1, points 5, 7, 39 et 40 ; art. 4",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Acte du 8 juillet 2026, publié au JOUE le 24 juillet 2026 ; entrée en vigueur au troisième jour, le 27 juillet.",
+        "Modifie notamment les articles 4, 6, 111 et 113 de l’AI Act.",
+        "Le report des sections 1 à 3 du chapitre III est du droit adopté, non une proposition."
+      ],
+      "description": "Acte du 8 juillet 2026, publié au JOUE le 24 juillet 2026 ; entrée en vigueur au troisième jour, le 27 juillet. Modifie notamment les articles 4, 6, 111 et 113 de l’AI Act. Le report des sections 1 à 3 du chapitre III est du droit adopté, non une proposition.",
+      "category": "legislation"
+    },
+    {
+      "id": "RIA-113",
+      "title": "AI Act — article 113 consolidé",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113",
+      "source_type": "official_legal_reproduction",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "Art. 113",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Date générale 2 août 2026, avec exceptions.",
+        "Chapitre III sections 1 à 3, sauf art. 6(5) : 2 décembre 2027 pour art. 6(2)/Annexe III ; 2 août 2028 pour art. 6(1)/Annexe I.",
+        "L’explorateur de la Commission reproduit la consolidation au 27 juillet 2026 ; le JOUE fait foi."
+      ],
+      "description": "Date générale 2 août 2026, avec exceptions. Chapitre III sections 1 à 3, sauf art. 6(5) : 2 décembre 2027 pour art. 6(2)/Annexe III ; 2 août 2028 pour art. 6(1)/Annexe I. L’explorateur de la Commission reproduit la consolidation au 27 juillet 2026 ; le JOUE fait foi.",
+      "category": "official_legal_reproduction"
+    },
+    {
+      "id": "RIA-6",
+      "title": "AI Act — article 6 : classification",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6",
+      "source_type": "official_legal_reproduction",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "Art. 6(1)–(4)",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Art. 6(1) : produit ou composant de sécurité couvert par Annexe I et évaluation de conformité par un tiers requise.",
+        "Les nouveaux §1a–1c précisent les aspects hors sécurité et la nature de l’évaluation par tiers.",
+        "La voie Annexe III et ses exceptions encadrées se distinguent de la voie produit ; le profilage maintient le haut risque dans les cas visés."
+      ],
+      "description": "Art. 6(1) : produit ou composant de sécurité couvert par Annexe I et évaluation de conformité par un tiers requise. Les nouveaux §1a–1c précisent les aspects hors sécurité et la nature de l’évaluation par tiers. La voie Annexe III et ses exceptions encadrées se distinguent de la voie produit ; le profilage maintient le haut risque dans les cas visés.",
+      "category": "official_legal_reproduction"
+    },
+    {
+      "id": "RIA-III",
+      "title": "AI Act — annexe III",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3",
+      "source_type": "official_legal_reproduction",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "Annexe III, 5(a), 5(d)",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Point 5(a) : certaines décisions publiques d’éligibilité à des prestations et services essentiels, dont la santé.",
+        "Point 5(d) : appels d’urgence, affectation des secours et triage des patients en urgence."
+      ],
+      "description": "Point 5(a) : certaines décisions publiques d’éligibilité à des prestations et services essentiels, dont la santé. Point 5(d) : appels d’urgence, affectation des secours et triage des patients en urgence.",
+      "category": "official_legal_reproduction"
+    },
+    {
+      "id": "RIA-3",
+      "title": "AI Act — article 3 : définitions",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-3",
+      "source_type": "official_legal_reproduction",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "Art. 3(3),(4),(12),(23)",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Fournisseur : développe ou fait développer et commercialise/met en service sous son nom.",
+        "Déployeur : utilise sous son autorité, hors activité personnelle non professionnelle.",
+        "Destination et modification substantielle ont des définitions précises."
+      ],
+      "description": "Fournisseur : développe ou fait développer et commercialise/met en service sous son nom. Déployeur : utilise sous son autorité, hors activité personnelle non professionnelle. Destination et modification substantielle ont des définitions précises.",
+      "category": "official_legal_reproduction"
+    },
+    {
+      "id": "RIA-25",
+      "title": "AI Act — responsabilités dans la chaîne de valeur",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-25",
+      "source_type": "official_legal_reproduction",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "Art. 25",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Certaines nouvelles marques, modifications substantielles ou transformations de destination font endosser le rôle de fournisseur.",
+        "Ne pas conclure que tout réglage local constitue automatiquement une modification substantielle."
+      ],
+      "description": "Certaines nouvelles marques, modifications substantielles ou transformations de destination font endosser le rôle de fournisseur. Ne pas conclure que tout réglage local constitue automatiquement une modification substantielle.",
+      "category": "official_legal_reproduction"
+    },
+    {
+      "id": "RIA-4",
+      "title": "AI Act — maîtrise de l’IA, rédaction modifiée en 2026",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4",
+      "source_type": "official_legal_reproduction",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "Art. 4",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Les fournisseurs et déployeurs prennent des mesures pour soutenir la maîtrise de l’IA de leur personnel et des personnes agissant pour eux.",
+        "Pas d’obligation de garantir un niveau individuel spécifique.",
+        "Soutien de la Commission et des États membres ; l’obligation des organisations n’est pas supprimée."
+      ],
+      "description": "Les fournisseurs et déployeurs prennent des mesures pour soutenir la maîtrise de l’IA de leur personnel et des personnes agissant pour eux. Pas d’obligation de garantir un niveau individuel spécifique. Soutien de la Commission et des États membres ; l’obligation des organisations n’est pas supprimée.",
+      "category": "official_legal_reproduction"
+    },
+    {
+      "id": "RIA-9",
+      "title": "AI Act — article 9 : Gestion des risques",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-9",
+      "source_type": "official_legal_reproduction",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "Art. 9",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Processus continu et itératif documenté ; risques prévisibles, mesures, essais et suivi.",
+        "Lire avec le calendrier de l’article 113 et les règles transitoires applicables."
+      ],
+      "description": "Processus continu et itératif documenté ; risques prévisibles, mesures, essais et suivi. Lire avec le calendrier de l’article 113 et les règles transitoires applicables.",
+      "category": "official_legal_reproduction"
+    },
+    {
+      "id": "RIA-10",
+      "title": "AI Act — article 10 : Données et gouvernance",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-10",
+      "source_type": "official_legal_reproduction",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "Art. 10",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Qualité des données, provenance, préparation et biais au regard de la destination ; ne pas promettre un jeu parfaitement exempt de toute erreur.",
+        "Lire avec le calendrier de l’article 113 et les règles transitoires applicables."
+      ],
+      "description": "Qualité des données, provenance, préparation et biais au regard de la destination ; ne pas promettre un jeu parfaitement exempt de toute erreur. Lire avec le calendrier de l’article 113 et les règles transitoires applicables.",
+      "category": "official_legal_reproduction"
+    },
+    {
+      "id": "RIA-11",
+      "title": "AI Act — article 11 : Documentation technique",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-11",
+      "source_type": "official_legal_reproduction",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "Art. 11",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Documentation avant mise sur le marché/service et tenue à jour ; simplifications ciblées pour PME et petites entreprises à moyenne capitalisation.",
+        "Lire avec le calendrier de l’article 113 et les règles transitoires applicables."
+      ],
+      "description": "Documentation avant mise sur le marché/service et tenue à jour ; simplifications ciblées pour PME et petites entreprises à moyenne capitalisation. Lire avec le calendrier de l’article 113 et les règles transitoires applicables.",
+      "category": "official_legal_reproduction"
+    },
+    {
+      "id": "RIA-12",
+      "title": "AI Act — article 12 : Journaux",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-12",
+      "source_type": "official_legal_reproduction",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "Art. 12",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Capacité d’enregistrement automatique des événements utiles à la traçabilité et au suivi.",
+        "Lire avec le calendrier de l’article 113 et les règles transitoires applicables."
+      ],
+      "description": "Capacité d’enregistrement automatique des événements utiles à la traçabilité et au suivi. Lire avec le calendrier de l’article 113 et les règles transitoires applicables.",
+      "category": "official_legal_reproduction"
+    },
+    {
+      "id": "RIA-13",
+      "title": "AI Act — article 13 : Information des déployeurs",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-13",
+      "source_type": "official_legal_reproduction",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "Art. 13",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Instructions compréhensibles, destination, performances, limites, moyens de contrôle humain et exigences d’utilisation.",
+        "Lire avec le calendrier de l’article 113 et les règles transitoires applicables."
+      ],
+      "description": "Instructions compréhensibles, destination, performances, limites, moyens de contrôle humain et exigences d’utilisation. Lire avec le calendrier de l’article 113 et les règles transitoires applicables.",
+      "category": "official_legal_reproduction"
+    },
+    {
+      "id": "RIA-14",
+      "title": "AI Act — article 14 : Contrôle humain",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14",
+      "source_type": "official_legal_reproduction",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "Art. 14",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Mesures proportionnées permettant compréhension, suivi, interprétation, désaccord, intervention ou arrêt dans un état sûr.",
+        "Lire avec le calendrier de l’article 113 et les règles transitoires applicables."
+      ],
+      "description": "Mesures proportionnées permettant compréhension, suivi, interprétation, désaccord, intervention ou arrêt dans un état sûr. Lire avec le calendrier de l’article 113 et les règles transitoires applicables.",
+      "category": "official_legal_reproduction"
+    },
+    {
+      "id": "RIA-15",
+      "title": "AI Act — article 15 : Exactitude, robustesse et cybersécurité",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-15",
+      "source_type": "official_legal_reproduction",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "Art. 15",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Niveaux appropriés au contexte et maintenus au cours du cycle de vie ; métriques déclarées ; résistance aux erreurs.",
+        "Lire avec le calendrier de l’article 113 et les règles transitoires applicables."
+      ],
+      "description": "Niveaux appropriés au contexte et maintenus au cours du cycle de vie ; métriques déclarées ; résistance aux erreurs. Lire avec le calendrier de l’article 113 et les règles transitoires applicables.",
+      "category": "official_legal_reproduction"
+    },
+    {
+      "id": "RIA-26",
+      "title": "AI Act — article 26 : Obligations des déployeurs",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-26",
+      "source_type": "official_legal_reproduction",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "Art. 26",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Usage selon instructions ; contrôle humain compétent, formé, autorisé et soutenu ; données d’entrée pertinentes, surveillance, incidents et journaux sous conditions.",
+        "Lire avec le calendrier de l’article 113 et les règles transitoires applicables."
+      ],
+      "description": "Usage selon instructions ; contrôle humain compétent, formé, autorisé et soutenu ; données d’entrée pertinentes, surveillance, incidents et journaux sous conditions. Lire avec le calendrier de l’article 113 et les règles transitoires applicables.",
+      "category": "official_legal_reproduction"
+    },
+    {
+      "id": "MDR",
+      "title": "Règlement (UE) 2017/745, consolidation au 9 novembre 2026",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02017R0745-20261109",
+      "source_type": "legislation",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "Art. 2(12),5,52,61 ; Annexe VIII, règle 11",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "La destination est définie par les informations du fabricant et l’évaluation clinique.",
+        "Règle 11 : décision diagnostique/thérapeutique IIa, avec IIb/III selon conséquences ; surveillance physiologique IIa/IIb ; autres logiciels I sous les autres règles applicables.",
+        "Démonstration de conformité et évaluation clinique selon les dispositions applicables."
+      ],
+      "description": "La destination est définie par les informations du fabricant et l’évaluation clinique. Règle 11 : décision diagnostique/thérapeutique IIa, avec IIb/III selon conséquences ; surveillance physiologique IIa/IIb ; autres logiciels I sous les autres règles applicables. Démonstration de conformité et évaluation clinique selon les dispositions applicables.",
+      "category": "legislation"
+    },
+    {
+      "id": "MDCG-SW",
+      "title": "MDCG 2019-11, révision 1 — qualification/classification des logiciels",
+      "url": "https://health.ec.europa.eu/system/files/2025-06/mdcg_2019_11_en.pdf",
+      "source_type": "official_guidance",
+      "status": "Guide MDCG non contraignant, juin 2025",
+      "provision": "Sections 1–4, notamment règle 11",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Révision de juin 2025 ; qualification par destination, indépendamment du support mobile/cloud/embarqué.",
+        "La qualification précède la classification.",
+        "Guide avalisé par le MDCG, non contraignant ; ne pas le présenter comme une nouvelle loi."
+      ],
+      "description": "Révision de juin 2025 ; qualification par destination, indépendamment du support mobile/cloud/embarqué. La qualification précède la classification. Guide avalisé par le MDCG, non contraignant ; ne pas le présenter comme une nouvelle loi.",
+      "category": "official_guidance"
+    },
+    {
+      "id": "MDR-REFORME",
+      "title": "Procédure 2025/0404(COD), COM(2025)1023",
+      "url": "https://oeil.europarl.europa.eu/oeil/fr/procedure-file?reference=2025%2F0404%28COD%29",
+      "source_type": "official_legislative_procedure",
+      "status": "En cours au 20 décembre 2026",
+      "provision": "Procédure 2025/0404(COD)",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Proposition publiée16 décembre 2025 ; vote partiel du Parlement16 décembre 2026 et renvoi aux négociations.",
+        "À distinguer de l’AI Omnibus déjà entré en vigueur ; les amendements envisagés au MDR/IVDR et à l’Annexe I du RIA ne sont pas du droit adopté à cette date."
+      ],
+      "description": "Proposition publiée16 décembre 2025 ; vote partiel du Parlement16 décembre 2026 et renvoi aux négociations. À distinguer de l’AI Omnibus déjà entré en vigueur ; les amendements envisagés au MDR/IVDR et à l’Annexe I du RIA ne sont pas du droit adopté à cette date.",
+      "category": "official_legislative_procedure"
+    },
+    {
+      "id": "MDR-CONSEIL",
+      "title": "Mandat du Conseil sur la réforme MDR/IVDR,8 décembre 2026",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/08/council-backs-simpler-eu-rules-for-medical-devices-while-safeguarding-patient-safety/",
+      "source_type": "official_legislative_procedure",
+      "status": "Mandat de négociation,8 décembre 2026",
+      "provision": "",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Le Conseil adopte sa position de négociation sur des changements proposés, sans adoption définitive du règlement."
+      ],
+      "description": "Le Conseil adopte sa position de négociation sur des changements proposés, sans adoption définitive du règlement.",
+      "category": "official_legislative_procedure"
+    },
+    {
+      "id": "RGPD-II",
+      "title": "RGPD — principes, licéité et données sensibles",
+      "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2",
+      "source_type": "official_legal_reproduction",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "Art. 5,6,7,9",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Art. 5 : finalité, minimisation, durée, sécurité et responsabilité.",
+        "Art. 6 et9 répondent à deux exigences cumulatives pour des données de santé.",
+        "Art. 9(2)(h) et9(3) : soins et conditions de secret ; le consentement est une exception possible sous conditions, non universelle."
+      ],
+      "description": "Art. 5 : finalité, minimisation, durée, sécurité et responsabilité. Art. 6 et9 répondent à deux exigences cumulatives pour des données de santé. Art. 9(2)(h) et9(3) : soins et conditions de secret ; le consentement est une exception possible sous conditions, non universelle.",
+      "category": "official_legal_reproduction"
+    },
+    {
+      "id": "RGPD-III",
+      "title": "RGPD — droits et décisions automatisées",
+      "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3",
+      "source_type": "official_legal_reproduction",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "Art. 12–15,22",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Art. 12–15 : information et accès selon les situations.",
+        "Art. 22 : décisions exclusivement automatisées à effet juridique ou comparable ; exceptions et garanties ; restriction supplémentaire pour données sensibles au §4."
+      ],
+      "description": "Art. 12–15 : information et accès selon les situations. Art. 22 : décisions exclusivement automatisées à effet juridique ou comparable ; exceptions et garanties ; restriction supplémentaire pour données sensibles au §4.",
+      "category": "official_legal_reproduction"
+    },
+    {
+      "id": "RGPD-IV",
+      "title": "RGPD — responsabilités et analyse d’impact",
+      "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4",
+      "source_type": "official_legal_reproduction",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "Art. 24–28,32,35–36",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Responsabilités, sous-traitance, protection dès la conception, sécurité.",
+        "AIPD préalable quand risque élevé probable ; santé à grande échelle explicitement visée ; demander conseil au DPO désigné."
+      ],
+      "description": "Responsabilités, sous-traitance, protection dès la conception, sécurité. AIPD préalable quand risque élevé probable ; santé à grande échelle explicitement visée ; demander conseil au DPO désigné.",
+      "category": "official_legal_reproduction"
+    },
+    {
+      "id": "CNIL-BASES",
+      "title": "CNIL — les bases légales du RGPD",
+      "url": "https://www.cnil.fr/fr/les-bases-legales/liceite-essentiel-sur-les-bases-legales",
+      "source_type": "official_guidance",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Pas de hiérarchie universelle en faveur du consentement.",
+        "Choix documenté selon finalité et contexte ; articulation art. 6 et9."
+      ],
+      "description": "Pas de hiérarchie universelle en faveur du consentement. Choix documenté selon finalité et contexte ; articulation art. 6 et9.",
+      "category": "official_guidance"
+    },
+    {
+      "id": "CNIL-CONSENT",
+      "title": "CNIL — faut-il recueillir le consentement des patients ?",
+      "url": "https://www.cnil.fr/fr/cnil-direct/question/professionnels-de-sante-avec-le-rgpd-faut-il-recueillir-le-consentement-des",
+      "source_type": "official_guidance",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Les professionnels visés n’ont pas à recueillir un consentement RGPD pour les données nécessaires aux diagnostics et à la prise en charge.",
+        "Distinguer ce consentement de celui requis pour les actes médicaux."
+      ],
+      "description": "Les professionnels visés n’ont pas à recueillir un consentement RGPD pour les données nécessaires aux diagnostics et à la prise en charge. Distinguer ce consentement de celui requis pour les actes médicaux.",
+      "category": "official_guidance"
+    },
+    {
+      "id": "CNIL-AIPD",
+      "title": "CNIL — IA : réaliser une analyse d’impact si nécessaire",
+      "url": "https://www.cnil.fr/fr/realiser-une-analyse-dimpact-si-necessaire",
+      "source_type": "official_guidance",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Risque élevé, critères du CEPD et listes de la CNIL déterminent le besoin.",
+        "L’usage d’une IA ne se confond pas systématiquement avec le critère d’usage innovant.",
+        "Pour les systèmes à haut risque traitant des données personnelles, la CNIL présume généralement l’AIPD nécessaire."
+      ],
+      "description": "Risque élevé, critères du CEPD et listes de la CNIL déterminent le besoin. L’usage d’une IA ne se confond pas systématiquement avec le critère d’usage innovant. Pour les systèmes à haut risque traitant des données personnelles, la CNIL présume généralement l’AIPD nécessaire.",
+      "category": "official_guidance"
+    },
+    {
+      "id": "CSP-INFO",
+      "title": "Code de la santé publique — article L4001-3",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043890272",
+      "source_type": "legislation",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "L4001-3",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Pour les dispositifs visés : information de la personne sur l’utilisation et le cas échéant l’interprétation.",
+        "Accès des professionnels aux données et résultats ; explicabilité du fonctionnement pour les utilisateurs."
+      ],
+      "description": "Pour les dispositifs visés : information de la personne sur l’utilisation et le cas échéant l’interprétation. Accès des professionnels aux données et résultats ; explicabilité du fonctionnement pour les utilisateurs.",
+      "category": "legislation"
+    },
+    {
+      "id": "CSP-HDS",
+      "title": "Code de la santé publique — article L1111-8",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049571347",
+      "source_type": "legislation",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "L1111-8",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Hébergement pour le compte des producteurs/collecteurs des données ou du patient dans le périmètre défini.",
+        "Contrat ; certification pour l’hébergement numérique concerné ; pas une certification clinique de l’IA."
+      ],
+      "description": "Hébergement pour le compte des producteurs/collecteurs des données ou du patient dans le périmètre défini. Contrat ; certification pour l’hébergement numérique concerné ; pas une certification clinique de l’IA.",
+      "category": "legislation"
+    },
+    {
+      "id": "HAS-CNIL",
+      "title": "IA en contexte de soins : accompagner le bon usage",
+      "url": "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf",
+      "source_type": "official_guidance",
+      "status": "Guide final, novembre 2026 ; distinguer règles légales et recommandations",
+      "provision": "Fiches3,5,8,9,10 ; pp42–43,56–59",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Guide adopté18 novembre et publié27 novembre 2026,98 pages,11 fiches.",
+        "Distingue consentement aux soins, recherche, données et essais réels.",
+        "Fonctionnement en soins : base appropriée art. 6(e/f) et9(h) sous conditions ; position sur décisions entièrement automatisées de prise en charge,pp56–57."
+      ],
+      "description": "Guide adopté18 novembre et publié27 novembre 2026,98 pages,11 fiches. Distingue consentement aux soins, recherche, données et essais réels. Fonctionnement en soins : base appropriée art. 6(e/f) et9(h) sous conditions ; position sur décisions entièrement automatisées de prise en charge,pp56–57.",
+      "category": "official_guidance"
+    },
+    {
+      "id": "GUIDE-PAGE",
+      "title": "Présentation officielle du guide HAS–CNIL final",
+      "url": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
+      "source_type": "official_guidance",
+      "status": "En vigueur ou source institutionnelle actuelle au 20 décembre 2026",
+      "provision": "",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Publié27 novembre 2026 ; destiné aux déployeurs et utilisateurs en santé ;11 fiches couvrant le cycle de vie.",
+        "Éviter de citer le projet de consultation de mars 2026 comme version finale."
+      ],
+      "description": "Publié27 novembre 2026 ; destiné aux déployeurs et utilisateurs en santé ;11 fiches couvrant le cycle de vie. Éviter de citer le projet de consultation de mars 2026 comme version finale.",
+      "category": "official_guidance"
+    },
+    {
+      "id": "HCLM",
+      "title": "Tran, K. P.(in press). Human-Centered Learning Mechanics: Control, Calibration and Governed Action for Industrial AI Decision Systems. Springer Nature.",
+      "url": "",
+      "source_type": "author_supplied_method",
+      "status": "Manuscrit fourni ; publication annoncée in press par l’auteur ; citation sans DOI inventé",
+      "provision": "Chapitres 1,3,4,6",
+      "verified_as_of": "2026-12-20",
+      "verified_claims": [
+        "Quatre couches représentation, évidence, décision, gouvernance ; actions admissibles sûres/autorisées/réalisables.",
+        "Cadre méthodologique adopté dans le cours ; aucune équivalence à une certification ou obligation légale.",
+        "Vocabulaire repris des sources pédagogiques déjà vérifiées et conservées dans le cours original."
+      ],
+      "description": "Quatre couches représentation, évidence, décision, gouvernance ; actions admissibles sûres/autorisées/réalisables. Cadre méthodologique adopté dans le cours ; aucune équivalence à une certification ou obligation légale. Vocabulaire repris des sources pédagogiques déjà vérifiées et conservées dans le cours original.",
+      "category": "author_supplied_method"
+    }
+  ]
+}
