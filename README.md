@@ -13,9 +13,8 @@ Chaque atelier propose des paramètres modifiables, des résultats calculés, un
 ou plusieurs graphiques SVG, une méthode expliquée, une question à discuter,
 une réinitialisation et des exports CSV/JSON.
 
-**Toutes les données sont synthétiques ou hypothétiques.** Aucun résultat ne
-constitue une décision de soin, une performance clinique ou une réplication
-revendiquée des publications citées. N'introduisez aucune donnée de patient.
+**Toutes les données sont synthétiques ou hypothétiques.** Elles permettent
+d’explorer les méthodes, de comparer des scénarios et d’expliciter les hypothèses.
 
 [Ouvrir le laboratoire](https://kimphuctran.github.io/iot-applications-mobiles-sante-centrale-lille/) · [Programme officiel MIAS](https://centralelille.fr/formation/masters/master-mias/)
 
@@ -60,8 +59,8 @@ Les bibliothèques nécessaires sont NumPy, pandas, matplotlib et scikit-learn.
 
 Le deuxième notebook entraîne réellement une petite forêt aléatoire sur un
 jeu de personnes fictives. Il compare deux protocoles de partage et calcule
-la confusion et la calibration sur des personnes réservées. Les résultats
-sont ceux du jeu construit, sans interprétation de performance médicale.
+la confusion et la calibration sur les personnes du jeu synthétique réservées
+pour le test.
 
 Chaque notebook crée un dossier `sorties_cas_N` avec ses résultats et données
 synthétiques. Dans Colab, le panneau **Fichiers** permet de les télécharger.
@@ -79,15 +78,16 @@ cellules Python dans l'ordre.
 | 5 | Travail requis 10 h/j contre 8 h/j disponibles ; déficit annuel 500 h ; ressources de première année 161 500 €. À trois événements/personne/j : 217 750 € et 1 750 h de déficit. |
 
 Le contrôle FHIR porte sur quatre conditions du contrat local : 5 000 valeurs,
-2 ms, mV et absence de contradiction `value[x]` / `dataAbsentReason`. Il ne
-remplace pas un validateur FHIR R4, la validation d'un profil, des terminologies
-ou des références Patient/Device. L'export peut délibérément contenir les
+2 ms, mV et absence de contradiction `value[x]` / `dataAbsentReason`. La validation
+complète FHIR R4, les profils, les terminologies et la résolution des références
+Patient/Device sont des vérifications complémentaires. L'export peut contenir les
 incohérences choisies pour l'exercice et les conserve pour l'analyse.
 
-Les limites HCLM de qualité, fraîcheur, charge et audit sont déclarées pour
-l'enseignement. Le code ne produit ni borne statistique, ni habilitation,
-ni autorisation clinique. Les conditions sont conjointes ; un score élevé
-ne compense pas une preuve périmée ou une alternative inexécutable.
+Les limites HCLM de qualité, fraîcheur, charge et audit sont des hypothèses
+déclarées pour l’exercice. Les bornes d’erreur et de délai sont fournies au modèle ;
+leur estimation relève d’un protocole d’audit distinct. L’autorité d’un professionnel
+est une condition explicite du scénario. Les conditions sont conjointes ; un score
+élevé ne compense pas une preuve périmée ou une alternative inexécutable.
 
 ## Exécuter le site localement
 
@@ -158,8 +158,8 @@ uniquement une propriété structurelle du calcul.
 Les simulations ne transmettent pas les paramètres ou notes. L'état reste
 uniquement en mémoire dans l'onglet et n'utilise pas de stockage persistant.
 Le rapport JSON inclut la réponse libre uniquement si l'étudiant choisit
-l'export. Le CSV contient les résultats calculés. Ne saisir aucune information
-identifiante ou donnée de santé réelle.
+l'export. Le CSV contient les résultats calculés à partir des données synthétiques
+du scénario.
 
 La navigation des cas prend en charge les flèches du clavier, Début et Fin.
 Les champs possèdent des labels ; les graphiques SVG ont titres et descriptions,
@@ -172,12 +172,10 @@ aux petits écrans et respecte la préférence de réduction des animations.
 Les sources primaires sont liées dans chaque notebook et dans l'interface :
 HL7 FHIR R4, McMahan et al. (2017), scikit-learn, Guo et al. (2017), IMDRF,
 DECIDE-AI et les travaux de l'enseignant. Le cadre HCLM structure l'admissibilité,
-la capacité et la gouvernance ; sa transposition à un parcours clinique exige
-ses propres preuves.
+la capacité et la gouvernance dans les scénarios étudiés.
 
 Utiliser `CITATION.cff` pour citer le laboratoire. Citer aussi les publications
-originales lorsque leurs méthodes sont employées. Les noms d'établissements
-situent l'enseignement et ne revendiquent aucune approbation institutionnelle.
+originales lorsque leurs méthodes sont employées.
 
 ## Licences
 

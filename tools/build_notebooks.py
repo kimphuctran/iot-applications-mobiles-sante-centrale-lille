@@ -28,8 +28,7 @@ def intro(n,purpose):
 
 Le notebook est **autonome** : aucun import depuis GitHub, aucun téléchargement de données,
 aucune clé API. NumPy, pandas, matplotlib et scikit-learn sont les bibliothèques usuelles de Colab.
-Les exemples sont entièrement **synthétiques ou hypothétiques**. Ils ne constituent ni un outil
-de diagnostic ni une preuve de performance clinique. N'introduisez aucune donnée de patient.
+Les exemples sont entièrement **synthétiques ou hypothétiques**.
 
 [Ouvrir la simulation du cas {n}]({INDEX['site_url']}#case-{n}) ·
 [Voir les fichiers du cours](https://github.com/{INDEX['repository']})

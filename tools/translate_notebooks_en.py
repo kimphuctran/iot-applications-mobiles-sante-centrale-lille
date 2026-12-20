@@ -54,8 +54,7 @@ Management of Artificial Intelligence in Healthcare — multidisciplinary master
 This notebook is **self-contained**: it imports no course code from GitHub,
 downloads no dataset and needs no API key. NumPy, pandas, matplotlib and
 scikit-learn are standard Colab libraries. Every example is **synthetic or
-hypothetical**. None is a diagnostic tool or evidence of clinical performance.
-Do not enter patient data.
+hypothetical**.
 
 The Python parameter names and export schema identifiers are shared with the
 French version so that scenarios can be compared directly. Their meanings are

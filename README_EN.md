@@ -7,13 +7,13 @@
 **[Master Management de l’intelligence artificielle en santé (MIAS) — Centrale Lille](https://centralelille.fr/formation/masters/master-mias/)**  
 Management of Artificial Intelligence in Healthcare
 
-Course designed and taught by **[Kim Phuc Tran](https://sites.google.com/view/kim-phuc-tran)**, **ENSAIT – Université de Lille · GEMTEX**. The laboratory connects his work on industrial AI, human-centred learning, explainability, federated learning and decision support with questions that healthcare students can investigate. Transfer to clinical use requires its own evidence.
+Course designed and taught by **[Kim Phuc Tran](https://sites.google.com/view/kim-phuc-tran)**, **ENSAIT – Université de Lille · GEMTEX**. The laboratory connects his work on industrial AI, human-centred learning, explainability, federated learning and decision support with questions that healthcare students can investigate.
 
 [Open the English laboratory](https://kimphuctran.github.io/iot-applications-mobiles-sante-centrale-lille/?lang=en) · [Official Master’s programme](https://centralelille.fr/formation/masters/master-mias/) · [Instructor’s website](https://sites.google.com/view/kim-phuc-tran)
 
 Five workshops connect the signal, the model, the decision and the implementation project. Each provides adjustable parameters, computed results, meaningful SVG charts, a method guide, an interpretation question, reset controls and CSV/JSON exports.
 
-**All data are synthetic or hypothetical.** The outputs are not care decisions, clinical performance claims or claimed replications of the cited publications. Do not enter patient data. Institutional names identify the teaching context; no institutional endorsement is claimed.
+**All data are synthetic or hypothetical.** They support method exploration, scenario comparison and explicit discussion of assumptions.
 
 ## Choose a language
 
@@ -41,7 +41,7 @@ Notebooks include questions, concise collapsible solutions and an optional exten
 
 The interface needs no account or API key. Colab may require a Google account to execute a notebook; the same file also works in Jupyter. Dependencies are NumPy, pandas, matplotlib and scikit-learn.
 
-Notebook 2 trains a small random forest on fictional people. It compares a window-level split with a person-level split and reports confusion and calibration for the test population. It does not interpret these constructed results as medical performance. The browser case separately illustrates expected counts and prevalence arithmetic; it does not train a model in the browser.
+Notebook 2 trains a small random forest on fictional people. It compares a window-level split with a person-level split and reports confusion and calibration for the synthetic test population. The browser case separately illustrates expected counts and prevalence arithmetic; it does not train a model in the browser.
 
 Each English notebook exports its constructed data and results to `outputs_case_N` (the French originals use `sorties_cas_N`). In Colab, use the **Files** panel to download them. Student parameters can be changed without importing the repository. Reference checks are separate from student scenarios, or test a structural property rather than a fixed student answer.
 
@@ -55,9 +55,9 @@ Each English notebook exports its constructed data and results to `outputs_case_
 | 4 | Counts 100/300/600 and updates +0.02/+0.04/−0.01: aggregate 0.008; without C, 0.035; without a participating population, no average. |
 | 5 | 10 h/day required versus 8 h/day available; annual shortfall 500 h; first-year resources €161,500. At three events/person/day: €217,750 and a shortfall of 1,750 h. |
 
-The FHIR check covers four local contract conditions: 5,000 values, 2 ms, mV and no contradiction between `value[x]` and `dataAbsentReason`. It does not replace a complete FHIR R4 validator, profile validation, terminology validation or resolution of Patient/Device references. An export deliberately retains inconsistencies selected for the exercise.
+The FHIR check covers four local contract conditions: 5,000 values, 2 ms, mV and no contradiction between `value[x]` and `dataAbsentReason`. Complete FHIR R4 validation, profiles, terminology and resolution of Patient/Device references are complementary checks. An export deliberately retains inconsistencies selected for the exercise.
 
-HCLM thresholds for quality, freshness, workload and audit are teaching assumptions. The program does not estimate a statistical bound, grant professional authority or authorise clinical use. Conditions are conjunctive: a high score cannot compensate for expired evidence or an infeasible alternative. The course uses HCLM as a methodological framework, not as a regulatory requirement or a claim of clinical validation.
+HCLM thresholds for quality, freshness, workload and audit are declared exercise assumptions. Error and delay bounds are model inputs; estimating them requires a separate audit protocol. Professional authority is an explicit scenario condition. Conditions are conjunctive: a high score cannot compensate for expired evidence or an infeasible alternative. HCLM provides the framework for connecting evidence, authority and capacity.
 
 ## Run the site locally
 
@@ -103,7 +103,7 @@ The language checks cover placeholders, translated metadata and preservation of 
 
 ## Data, access and accessibility
 
-Simulations do not send parameters or notes anywhere. State stays in tab memory without persistent storage. The JSON report includes the free-text answer only when the student chooses to export it. CSV exports contain calculated results. Do not enter identifying information or real health data.
+Simulations do not send parameters or notes anywhere. State stays in tab memory without persistent storage. The JSON report includes the free-text answer only when the student chooses to export it. CSV exports contain results calculated from the scenario’s synthetic data.
 
 Case navigation supports arrow keys, Home and End. Inputs have labels; SVG charts have titles and descriptions; essential results are also available as text or tables. Statuses use words in addition to colour. Layout adapts to small screens and respects reduced-motion preferences. The selected language updates the document language and accessibility text.
 
