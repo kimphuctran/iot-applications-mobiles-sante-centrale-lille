@@ -1,6 +1,6 @@
 import {DEFAULTS,acquisition,validation,hclm,federated,fhirContract,fhirObservation,economics} from './models.js';
 import {FIELDS,METHODS,PROMPTS,STAGES,field,check} from './content.js';
-import {t,getLanguage,getLocale,setLanguage,PAGE,METHODS_EN} from './i18n.js';
+import {t,getLanguage,getLocale,setLanguage,PAGE,METHODS_EN,LESSONS,METHODS_EXTRA} from './i18n.js';
 
 const $=(s,root=document)=>root.querySelector(s);
 const fmt=(x,d=2)=>x===null||!Number.isFinite(x)?t('Non défini'):new Intl.NumberFormat(getLocale(),{maximumFractionDigits:d}).format(x);
@@ -8,7 +8,12 @@ const pct=(x,d=1)=>x===null?t('Non défini'):`${fmt(x*100,d)} %`;
 const eur=x=>new Intl.NumberFormat(getLocale(),{style:'currency',currency:'EUR',maximumFractionDigits:0}).format(x);
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let index,svgId=0,activeCase='case-1';const state={},results={},notes={},resources={};
-const localModule=m=>getLanguage()==='en'?{...m,...m.en,notebook:m.notebook_en}:m;
+const localModule=m=>{
+ const lang=getLanguage();
+ if(lang==='fr')return m;
+ const lesson=LESSONS[lang]?.[m.number]||m.en;
+ return {...m,...lesson,duration:lang==='vi'?m.duration.replace('min','phút'):m.duration,notebook:m.notebook_en};
+};
 const modules=()=>index.modules.map(localModule);
 const translatedResult=value=>Array.isArray(value)?value.map(translatedResult):value&&typeof value==='object'?Object.fromEntries(Object.entries(value).map(([k,v])=>[k,translatedResult(v)])):typeof value==='string'?t(value):value;
 function metric(value,label,detail='',warning=false){return `<div class="metric${warning?' warning':''}"><span class="value">${esc(value)}</span><span class="label">${esc(t(label))}</span>${detail?`<small>${esc(t(detail))}</small>`:''}</div>`;}
@@ -30,14 +35,14 @@ function centresHtml(){return ['A','B','C'].map(k=>`<fieldset class="centre-fiel
 function colab(m){return `https://colab.research.google.com/github/${index.repository}/blob/${index.branch}/${m.notebook}`;}
 function buildPanels(){
   $('#case-tabs').innerHTML=modules().map(m=>`<a href="#${m.id}" role="tab" id="tab-${m.id}" aria-controls="${m.id}" aria-selected="false" tabindex="-1"><span class="tab-number">0${m.number}</span>${esc(m.short_title)}</a>`).join('');
-  $('#lab-panels').innerHTML=modules().map(m=>{const n=m.number;return `<section class="lab-panel" id="${m.id}" role="tabpanel" aria-labelledby="tab-${m.id}" hidden><header class="panel-heading"><div><p class="eyebrow">${t('Cas {number} / 5 · {duration}',{number:n,duration:esc(m.duration)})}</p><h2>${esc(m.title)}</h2><p>${esc(m.subtitle)}</p></div><a class="button primary" href="${colab(m)}" target="_blank" rel="noopener">${t('Ouvrir dans Colab ↗')}</a></header><div class="panel-body"><aside class="controls"><h3>${t('Vos hypothèses')}</h3><p class="controls-intro">${t('Modifier un paramètre met à jour les résultats.')}</p><form class="controls-form" data-case="${n}" aria-label="${t('Paramètres du cas {number}',{number:n})}"><div class="basic-fields">${n===4?centresHtml():FIELDS[n].basic.map(f=>inputHtml(n,f)).join('')}</div><details data-detail-id="params-${n}"><summary>${t(n===4?'Contrat de données FHIR':'Paramètres complémentaires')}</summary>${FIELDS[n].advanced.map(f=>inputHtml(n,f)).join('')}</details><button class="button ghost small" type="button" data-reset="${n}">${t('↺ Réinitialiser les paramètres')}</button></form></aside><div class="results" id="results-${n}" aria-label="${t('Résultats du cas {number}',{number:n})}"></div></div><div class="panel-learning"><div class="learning-grid"><details data-detail-id="method-${n}"><summary>${t('Méthode, symboles et limites')}</summary>${getLanguage()==='en'?METHODS_EN[n]:METHODS[n]}</details><div class="reflection"><label for="note-${n}">${t('À expliquer en binôme')}</label><p>${t(PROMPTS[n])}</p><textarea id="note-${n}" placeholder="${t('Votre hypothèse, votre observation et la prochaine preuve à chercher.')}" aria-label="${t('Réponse pédagogique au cas {number}',{number:n})}"></textarea></div></div><div class="export-bar"><span class="chart-caption">${t('Exporter ce scénario et garder une trace de votre raisonnement.')}</span><div class="button-group"><button class="button small" data-export="csv" data-case="${n}">${t('Résultats CSV')}</button><button class="button small" data-export="json" data-case="${n}">${t('Rapport JSON')}</button>${n===4?`<button class="button small" data-export="fhir" data-case="4">${t('Observation FHIR')}</button>`:''}</div></div><p class="export-status" id="export-status-${n}" role="status" aria-live="polite"></p></div></section>`;}).join('');
+  $('#lab-panels').innerHTML=modules().map(m=>{const n=m.number;return `<section class="lab-panel" id="${m.id}" role="tabpanel" aria-labelledby="tab-${m.id}" hidden><header class="panel-heading"><div><p class="eyebrow">${t('Cas {number} / 5 · {duration}',{number:n,duration:esc(m.duration)})}</p><h2>${esc(m.title)}</h2><p>${esc(m.subtitle)}</p></div><a class="button primary" href="${colab(m)}" target="_blank" rel="noopener">${t('Ouvrir dans Colab ↗')}</a></header><div class="panel-body"><aside class="controls"><h3>${t('Vos hypothèses')}</h3><p class="controls-intro">${t('Modifier un paramètre met à jour les résultats.')}</p><form class="controls-form" data-case="${n}" aria-label="${t('Paramètres du cas {number}',{number:n})}"><div class="basic-fields">${n===4?centresHtml():FIELDS[n].basic.map(f=>inputHtml(n,f)).join('')}</div><details data-detail-id="params-${n}"><summary>${t(n===4?'Contrat de données FHIR':'Paramètres complémentaires')}</summary>${FIELDS[n].advanced.map(f=>inputHtml(n,f)).join('')}</details><button class="button ghost small" type="button" data-reset="${n}">${t('↺ Réinitialiser les paramètres')}</button></form></aside><div class="results" id="results-${n}" aria-label="${t('Résultats du cas {number}',{number:n})}"></div></div><div class="panel-learning"><div class="learning-grid"><details data-detail-id="method-${n}"><summary>${t('Méthode, symboles et limites')}</summary>${METHODS_EXTRA[getLanguage()]?.[n]||(getLanguage()==='en'?METHODS_EN[n]:METHODS[n])}</details><div class="reflection"><label for="note-${n}">${t('À expliquer en binôme')}</label><p>${t(PROMPTS[n])}</p><textarea id="note-${n}" placeholder="${t('Votre hypothèse, votre observation et la prochaine preuve à chercher.')}" aria-label="${t('Réponse pédagogique au cas {number}',{number:n})}"></textarea></div></div><div class="export-bar"><span class="chart-caption">${t('Exporter ce scénario et garder une trace de votre raisonnement.')}</span><div class="button-group"><button class="button small" data-export="csv" data-case="${n}">${t('Résultats CSV')}</button><button class="button small" data-export="json" data-case="${n}">${t('Rapport JSON')}</button>${n===4?`<button class="button small" data-export="fhir" data-case="4">${t('Observation FHIR')}</button>`:''}</div></div><p class="export-status" id="export-status-${n}" role="status" aria-live="polite"></p></div></section>`;}).join('');
   $('#notebook-grid').innerHTML=modules().map(m=>`<article class="notebook-card"><p class="eyebrow">${t('Cas {number} · {duration}',{number:m.number,duration:esc(m.duration)})}</p><h3>${esc(m.title)}</h3><p>${esc(m.objective)}</p><div class="button-group"><a class="button primary small" href="${colab(m)}" target="_blank" rel="noopener">Colab ↗</a><a class="button small" href="${m.notebook}" download>${t('Télécharger .ipynb')}</a></div></article>`).join('');
   index.modules.forEach(m=>{updateCase(m.number);$(`#note-${m.number}`).value=notes[m.number]||'';});
 }
 function updateCase(n){const p=state[n],target=$(`#results-${n}`);let html='',r;
   try{
   if(n===1){r=acquisition(p);const missing=[];let start=null;r.rows.forEach((row,i)=>{if(!row.present&&start===null)start=row.time_s;if(start!==null&&(row.present||i===r.rows.length-1)){missing.push([start,row.time_s]);start=null;}});
-    html=`<div class="metrics">${metric(`${fmt(r.rawBytes/1e6)} ${getLanguage()==='en'?'MB':'Mo'}`,'Volume brut sur la durée','16 bits, hors métadonnées')}${metric(pct(r.expectedCoverage),'Couverture attendue','Sous pertes indépendantes')}${metric(`${fmt(r.batteryHours,0)} h`,'Autonomie idéalisée','Radio seule, hypothèses du cours')}${metric(`${fmt(r.packets,0)}`,'Paquets applicatifs')}${metric(`${fmt(r.clockDriftMs)} ms`,'Dérive d’horloge cumulée')}${metric(`${fmt(r.meanCurrentMa,3)} mA`,'Courant radio moyen',r.radioSaturated?'Budget radio saturé':'Repos 0,02 mA ; actif 8 mA',r.radioSaturated)}</div>`;
+    html=`<div class="metrics">${metric(`${fmt(r.rawBytes/1e6)} ${getLanguage()==='fr'?'Mo':'MB'}`,'Volume brut sur la durée','16 bits, hors métadonnées')}${metric(pct(r.expectedCoverage),'Couverture attendue','Sous pertes indépendantes')}${metric(`${fmt(r.batteryHours,0)} h`,'Autonomie idéalisée','Radio seule, hypothèses du cours')}${metric(`${fmt(r.packets,0)}`,'Paquets applicatifs')}${metric(`${fmt(r.clockDriftMs)} ms`,'Dérive d’horloge cumulée')}${metric(`${fmt(r.meanCurrentMa,3)} mA`,'Courant radio moyen',r.radioSaturated?'Budget radio saturé':'Repos 0,02 mA ; actif 8 mA',r.radioSaturated)}</div>`;
     html+=chartCard('Voir les absences, garder leur position',lineChart({title:'Trois secondes de signal synthétique avec paquets manquants',desc:'Courbe interrompue lorsque le paquet simulé est perdu. Les bandes roses situent les absences.',series:[{points:r.rows.map(d=>({x:d.time_s,y:d.present?d.amplitude_synthetique:null}))}],xmin:0,xmax:3,ymin:-.4,ymax:1.2,xlabel:'Temps de mesure (s)',ylabel:'Amplitude synthétique (unité arbitraire)',areas:missing}),'Extrait de 3 s ; graine fixe. Une absence n’est pas remplacée par une valeur nulle.');
     html+=`<div class="formula">${t("<strong>Volume</strong> = fréquence × durée × 2 octets. <strong>Autonomie</strong> = capacité en mAh / courant moyen en mA.")}</div>`;
     html+=interpretation(t('À ces hypothèses, un paquet couvre <strong>{duration} ms</strong> et le signal brut représente <strong>{rate} bit/s</strong>. La perte attendue couvre {missing} s sur l’enregistrement.',{duration:fmt(r.packetDurationMs),rate:fmt(r.bitrate,0),missing:fmt(r.expectedMissingSeconds)})+(r.radioSaturated?' '+t('Le temps radio demandé dépasse 100 % : le calendrier d’émission est irréalisable dans ce modèle.'):''),r.radioSaturated);
@@ -70,20 +75,30 @@ function updateCase(n){const p=state[n],target=$(`#results-${n}`);let html='',r;
   }catch(error){target.innerHTML=`<div class="error-box" role="alert">${esc(localizeError(error.message))}</div>`;}
 }
 function selectTab(id,focus=false){const valid=index.modules.some(m=>m.id===id)?id:'case-1';activeCase=valid;index.modules.forEach(m=>{const chosen=m.id===valid,tab=$(`#tab-${m.id}`);tab.setAttribute('aria-selected',String(chosen));tab.tabIndex=chosen?0:-1;$(`#${m.id}`).hidden=!chosen;if(chosen&&focus)tab.focus();});}
-function csvRows(n,r){
-  const en=getLanguage()==='en';
+function rawCsvRows(n,r){
+  const en=getLanguage()!=='fr';
   if(n===1)return [en?['time_s','synthetic_amplitude','present','packet']:['temps_s','amplitude_synthetique','present','paquet'],...r.rows.map(x=>[x.time_s,x.amplitude_synthetique,x.present,x.packet])];
   if(n===2)return [en?['type','name','value_1','value_2']:['type','nom','valeur_1','valeur_2'],...['tp','fn','fp','tn','ppv','mixing','brier','ece'].map(k=>[en?'indicator':'indicateur',k,r[k],'']),...r.bins.map((b,i)=>['calibration',`${en?'group':'groupe'}_${i+1}`,b.predicted,b.observed])];
   if(n===3)return [en?['condition','passed','value','limit']:['condition','satisfaite','valeur','limite'],...r.checks.map(c=>[t(c.label),c.pass,c.value,t(c.limit)]),...r.gates.map(c=>[t(c.label),c.pass,'',''])];
   if(n===4)return [en?['centre','people','participating','update','weight','contribution']:['centre','personnes','participant','mise_a_jour','poids','contribution'],...r.federation.rows.map(c=>[c.centre,c.n,c.active,c.delta,c.weight,c.weight*c.delta])];
   return [en?['type','name_or_day','value','unit']:['type','nom_ou_jour','valeur','unite'],...r.costs.map(c=>[en?'cost':'cout',t(c.label),c.value,'EUR']),[en?'indicator':'indicateur',en?'daily_shortfall':'deficit_quotidien',r.deficitHours,t('h/j')],[en?'indicator':'indicateur',en?'total_cost':'cout_total',r.totalCost,'EUR'],...r.backlog.map(d=>[en?'queue':'file',d.day,d.cases,en?'cases':'dossiers'])];
 }
+const csvNames={
+ vi:{time_s:'thoi_gian_s',synthetic_amplitude:'bien_do_mo_phong',present:'co_du_lieu',packet:'goi',type:'loai',name:'ten',value_1:'gia_tri_1',value_2:'gia_tri_2',indicator:'chi_so',calibration:'hieu_chuan',group:'nhom',condition:'dieu_kien',passed:'dat',value:'gia_tri',limit:'gioi_han',centre:'trung_tam',people:'so_nguoi',participating:'tham_gia',update:'cap_nhat',weight:'trong_so',contribution:'dong_gop',name_or_day:'ten_hoac_ngay',unit:'don_vi',cost:'chi_phi',daily_shortfall:'thieu_hut_moi_ngay',total_cost:'tong_chi_phi',queue:'hang_doi',cases:'ho_so'},
+ nl:{time_s:'tijd_s',synthetic_amplitude:'gesimuleerde_amplitude',present:'aanwezig',packet:'pakket',name:'naam',value_1:'waarde_1',value_2:'waarde_2',indicator:'indicator',calibration:'kalibratie',group:'groep',condition:'voorwaarde',passed:'voldaan',value:'waarde',limit:'grens',centre:'centrum',people:'personen',participating:'deelnemend',update:'wijziging',weight:'gewicht',contribution:'bijdrage',name_or_day:'naam_of_dag',unit:'eenheid',cost:'kosten',daily_shortfall:'dagelijks_tekort',total_cost:'totale_kosten',queue:'wachtrij',cases:'dossiers'}
+};
+function csvRows(n,r){
+ const names=csvNames[getLanguage()],rows=rawCsvRows(n,r);
+ if(!names)return rows;
+ return rows.map(row=>row.map(v=>typeof v==='string'?(names[v]??v.replace(/^group_/,names.group+'_')):v));
+}
 function download(data,name,type){const url=URL.createObjectURL(new Blob([data],{type})),a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);}
 function exportCase(n,type){
- const r=results[n],m=localModule(index.modules.find(m=>m.number===n)),en=getLanguage()==='en';if(!r)return;let data,name,mime;
+ const r=results[n],m=localModule(index.modules.find(m=>m.number===n)),en=getLanguage()!=='fr';if(!r)return;let data,name,mime;
  if(type==='csv'){data='\uFEFF'+csvRows(n,r).map(row=>row.map(v=>`"${String(v??'').replace(/"/g,'""')}"`).join(';')).join('\r\n');name=en?`mias_case_${n}_results_en.csv`:`mias_cas_${n}_resultats.csv`;mime='text/csv;charset=utf-8';}
  else if(type==='fhir'){const observation=fhirObservation(state[n]);observation.code.coding[0].display=t(observation.code.coding[0].display);data=JSON.stringify(observation,null,2);name=en?'mias_fhir_observation_example_en.json':'mias_observation_fhir_exemple.json';mime='application/json';}
- else{data=JSON.stringify({course:en?index.course_en:index.course,version:index.version,language:getLanguage(),module:m.title,created_at:new Date().toISOString(),nature:t('Scénario pédagogique à données synthétiques.'),parameters:state[n],results:translatedResult(r),question:t(PROMPTS[n]),student_note:$(`#note-${n}`).value,source_notebook:colab(m)},null,2);name=en?`mias_case_${n}_report_en.json`:`mias_cas_${n}_rapport.json`;mime='application/json';}
+ else{data=JSON.stringify({course:LESSONS[getLanguage()]?PAGE[getLanguage()].title.replace('<br>',' '):en?index.course_en:index.course,version:index.version,language:getLanguage(),module:m.title,created_at:new Date().toISOString(),nature:t('Scénario pédagogique à données synthétiques.'),parameters:state[n],results:translatedResult(r),question:t(PROMPTS[n]),student_note:$(`#note-${n}`).value,source_notebook:colab(m)},null,2);name=en?`mias_case_${n}_report_en.json`:`mias_cas_${n}_rapport.json`;mime='application/json';}
+ if(LESSONS[getLanguage()])name=name.replace('_en.','_'+getLanguage()+'.');
  download(data,name,mime);$(`#export-status-${n}`).textContent=t('Export préparé : {name}',{name});
 }
 function wire(){
@@ -105,12 +120,17 @@ function applyStaticCopy(){
 function renderResource(target){
  const data=resources[target];if(!data)return;const items=data.items||data.books||data.entries||[];
  const title=target==='#books-catalogue'?'Ouvrages et prolongements':'Textes et repères pour le projet';
- const en=getLanguage()==='en',oldOpen=$(target).querySelector('details')?.open||false;$(target).replaceChildren();
+ const en=getLanguage()!=='fr',oldOpen=$(target).querySelector('details')?.open||false;$(target).replaceChildren();
  const section=document.createElement('details');section.className='catalogue-details';section.dataset.detailId=target.slice(1);section.open=oldOpen;
  const heading=document.createElement('summary');heading.textContent=t('{title} — {count} notices',{title:t(title),count:items.length});section.append(heading);
+ if(LESSONS[getLanguage()]){
+  const languageNote=document.createElement('p');
+  languageNote.textContent=getLanguage()==='vi'?'Tài liệu tham khảo dưới đây bằng tiếng Anh.':'De volgende bronnen zijn in het Engels.';
+  section.append(languageNote);
+ }
  const noticeText=en?(data.notice_en||data.scope_en):(data.notice||data.scope);
  if(noticeText||data.as_of){const notice=document.createElement('p');notice.textContent=[noticeText,data.as_of?t('État des sources : {date}.',{date:new Intl.DateTimeFormat(getLocale(),{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'}).format(new Date(data.as_of+'T12:00:00Z'))}):null].filter(Boolean).join(' ');section.append(notice);}
- const grid=document.createElement('div');grid.className='catalogue-grid';
+ const grid=document.createElement('div');grid.className='catalogue-grid';grid.lang=en?'en':'fr';
  for(const item of items){
   const card=document.createElement('article');card.className='catalogue-item';
   const h=document.createElement('h4');h.textContent=(en?item.title_en:null)||item.title||item.full_title||t('Ressource');card.append(h);
@@ -137,6 +157,20 @@ function changeLanguage(language){
 }
 function localizeError(message){
  if(getLanguage()==='fr')return message;
+ if(LESSONS[getLanguage()]){
+  const vi=getLanguage()==='vi';
+  const rules=[
+   ['doit être fini.', 'phải là số hữu hạn.', 'moet eindig zijn.'],
+   ['doit être positif ou nul.', 'phải không âm.', 'moet niet-negatief zijn.'],
+   ['doit être strictement positif.', 'phải lớn hơn 0.', 'moet positief zijn.'],
+   ['doit être entre 0 et 100.', 'phải nằm trong khoảng 0 đến 100.', 'moet tussen 0 en 100 liggen.'],
+   ['probabilité entre 0 et 1.', 'phải nằm trong khoảng 0 đến 1.', 'moet tussen 0 en 1 liggen.']
+  ];
+  for(const [suffix,viText,nlText] of rules)if(message.endsWith(suffix))return vi?'Giá trị '+viText:'De waarde '+nlText;
+  if(message==='Au moins une fenêtre entière par personne.')return vi?'Cần ít nhất một cửa sổ đầy đủ mỗi người.':'Er is minstens één volledig venster per persoon nodig.';
+  if(message==='Probabilité entre zéro et un.')return vi?'Xác suất phải nằm trong khoảng từ 0 đến 1.':'De kans moet tussen nul en één liggen.';
+  return t(message);
+ }
  const names={'Fréquence':'Frequency','Durée':'Duration','Échantillons par paquet':'Samples per packet','Perte':'Loss','Temps radio':'Radio time','Capacité':'Capacity','Dérive':'Drift','Effectif':'Population size','Prévalence':'Prevalence','Sensibilité':'Sensitivity','Spécificité':'Specificity','Décalage':'Shift','Réviseurs':'Reviewers','Durée de revue':'Review duration','Heures disponibles':'Available hours','Demandes':'Requests','Âge relatif':'Relative queue age','Borne délai':'Deadline bound','Audit':'Audit','Borne erreur':'Error bound','Qualité':'Quality','Âge mesure':'Measurement age','Score':'Score','Échantillons':'Samples','Période':'Period','Personnes':'People','Événements':'Events','Durée revue':'Review duration','Jours':'Days','Coût horaire':'Hourly cost','Heures':'Hours','Intégration':'Integration','Formation':'Training','Exploitation':'Operations','Capteur':'Sensor'};
  const patterns=[[' doit être fini.',' must be finite.'],[' doit être positif ou nul.',' must be non-negative.'],[' doit être strictement positif.',' must be strictly positive.'],[' doit être entre 0 et 100.',' must be between 0 and 100.']];
  for(const [fr,en] of patterns)if(message.endsWith(fr)){const name=message.slice(0,-fr.length);return (names[name]||name.replace('Effectif ','Population ').replace('Mise à jour ','Update '))+en;}
