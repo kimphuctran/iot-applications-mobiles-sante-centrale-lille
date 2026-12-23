@@ -1,6 +1,6 @@
 # IoT and Mobile Applications for Smart Healthcare
 
-[Français](README.md) · **English**
+**English** · [Français](README.md)
 
 ## A teaching laboratory for the MIAS Master’s at Centrale Lille
 
@@ -17,9 +17,11 @@ Five workshops connect the signal, the model, the decision and the implementatio
 
 ## Choose a language
 
-Use the **Language** selector at the top of the laboratory. Switching between French and English preserves the five cases’ parameters, written answers, selected case and open help sections. Labels, charts, methods, accessibility text, catalogue descriptions and exported explanatory text follow the selected language. Numerical calculations use the same code in both languages.
+The laboratory opens in English unless the link specifies another language. The **Language** menu offers English, French, Dutch and Vietnamese. Switching preserves the five cases’ parameters, written answers, selected case and open help sections. Labels, charts, methods, accessibility text and exported explanations follow the selected language. Catalogues and notebooks are available in English and French.
 
-Share an English case with `?lang=en#case-N`, or a French case with `?lang=fr#case-N`. French is the default when no language is specified. The language is stored only in the URL; parameters and answers stay in tab memory. Original book titles and public source URLs are preserved.
+[English](https://kimphuctran.github.io/iot-applications-mobiles-sante-centrale-lille/?lang=en) · [Français](https://kimphuctran.github.io/iot-applications-mobiles-sante-centrale-lille/?lang=fr) · [Nederlands](https://kimphuctran.github.io/iot-applications-mobiles-sante-centrale-lille/?lang=nl) · [Tiếng Việt](https://kimphuctran.github.io/iot-applications-mobiles-sante-centrale-lille/?lang=vi)
+
+To share a workshop in English, use `?lang=en#case-N`. The current language is stored only in the URL. Parameters and answers stay in tab memory. Original book titles and public source URLs are preserved.
 
 ## Five cases
 
@@ -74,9 +76,9 @@ The site uses static HTML, CSS and native JavaScript. No build process, applicat
 ## Files and maintenance
 
 - `data/module_index.json`: canonical metadata, five stable anchors, both notebook paths, repository and **master** branch, official programme and instructor links.
-- `assets/models.js`: pure numerical models shared by both languages.
+- `assets/models.js`: pure numerical models shared by all four languages.
 - `assets/content.js`: canonical French teaching copy.
-- `assets/i18n.js`: explicit English translations and bilingual page content.
+- `assets/i18n.js`: translations and page content in four languages.
 - `assets/lab.js` and `assets/lab.css`: controls, charts, language switching and accessible interface.
 - `notebooks/` and `notebooks/en/`: standalone French and English notebooks.
 - `data/books_catalogue.json`: 26 public bibliographic entries, with editorial status, English descriptions and original titles.
@@ -99,7 +101,7 @@ python tools/execute_notebooks_en.py
 
 Numerical tests cover zero capacity, no participating centre, undefined PPV, total packet loss, radio saturation, renormalisation, observation inconsistencies and cost arithmetic. Local execution reports are stored in `.validation/`, which is not published.
 
-The language checks cover placeholders, translated metadata and preservation of parameters and written answers across a language change. A browser review also needs to check visual layout, focus, keyboard navigation and downloads in both languages.
+The language checks cover placeholders, translated metadata and preservation of parameters and written answers across a language change. A browser review also needs to check visual layout, focus, keyboard navigation and downloads in all four languages.
 
 ## Data, access and accessibility
 

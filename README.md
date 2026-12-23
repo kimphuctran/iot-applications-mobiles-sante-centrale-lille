@@ -1,6 +1,6 @@
 # IoT et applications mobiles pour la santé intelligente
 
-**Français** · [English](README_EN.md)
+[English](README_EN.md) · **Français**
 
 ## Laboratoire pédagogique · Master MIAS · Centrale Lille
 
@@ -20,16 +20,18 @@ d’explorer les méthodes, de comparer des scénarios et d’expliciter les hyp
 
 ## Choisir la langue
 
-Le sélecteur **Langue** propose le français et l’anglais. Il conserve les
+Le laboratoire s’ouvre en anglais par défaut. Le sélecteur propose l’anglais,
+le français, le néerlandais et le vietnamien. Il conserve les
 paramètres des cinq cas, la réponse saisie, le cas actif et les rubriques d’aide
-ouvertes. Les libellés, graphiques, méthodes, descriptions d’accessibilité,
-catalogues et textes des exports suivent la langue choisie. Les calculs restent
+ouvertes. Les libellés, graphiques, méthodes, descriptions d’accessibilité
+et textes des exports suivent la langue choisie. Les catalogues et notebooks
+sont disponibles en français et en anglais. Les calculs restent
 communs. Les titres originaux des livres et les liens sources sont conservés.
 
-[Version française](https://kimphuctran.github.io/iot-applications-mobiles-sante-centrale-lille/?lang=fr) · [English version](https://kimphuctran.github.io/iot-applications-mobiles-sante-centrale-lille/?lang=en)
+[English](https://kimphuctran.github.io/iot-applications-mobiles-sante-centrale-lille/?lang=en) · [Français](https://kimphuctran.github.io/iot-applications-mobiles-sante-centrale-lille/?lang=fr) · [Nederlands](https://kimphuctran.github.io/iot-applications-mobiles-sante-centrale-lille/?lang=nl) · [Tiếng Việt](https://kimphuctran.github.io/iot-applications-mobiles-sante-centrale-lille/?lang=vi)
 
-Pour partager un cas anglais : `?lang=en#case-N`. Le choix de langue reste dans
-l’URL ; les paramètres et réponses restent uniquement dans la mémoire de
+Pour partager un cas en anglais, utilisez `?lang=en#case-N`. La langue figure
+dans l’URL. Les paramètres et réponses restent uniquement dans la mémoire de
 l’onglet. Les cinq notebooks anglais autonomes sont dans `notebooks/en/`.
 
 ## Les cinq cas
@@ -111,7 +113,7 @@ GitHub et sources externes s'ouvrent à la demande.
   dépôt et branche **master**. L'interface et le générateur de notebooks lisent ce fichier.
 - `assets/models.js` : calculs purs, indépendants du navigateur.
 - `assets/content.js` : contenu pédagogique français.
-- `assets/i18n.js` : traductions anglaises explicites et textes bilingues de la page.
+- `assets/i18n.js` : traductions des ateliers et textes de la page en quatre langues.
 - `assets/lab.js` et `assets/lab.css` : contrôles, graphiques, choix de langue et interface accessible.
 - `notebooks/` et `notebooks/en/` : notebooks français et anglais autonomes, avec sorties exécutées.
 - `data/books_catalogue.json` : notices publiques d'ouvrages, statuts distincts et liens.

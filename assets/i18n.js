@@ -813,21 +813,13 @@ export const NL = {
   "Suivre incidents, performance, capacité et effets des interventions ; définir restriction, récupération et revue des nouvelles versions.": "Volg incidenten, prestaties, capaciteit en interventie-effecten. Leg beperkingen, herstel en beoordeling van nieuwe versies vast.",
   "La langue est maintenant le français. Vos paramètres et réponses sont conservés.": "De taal is nu Nederlands. Je parameters en antwoorden zijn bewaard."
 };
-const locales = {fr:'fr-FR',en:'en-GB',vi:'vi-VN',nl:'nl-NL'};
-const dictionaries = {fr:{},en:EN,vi:VI,nl:NL};
-const preference = 'kpt-lab-language';
-let currentLanguage = 'fr';
+const locales = {en:'en-GB',fr:'fr-FR',nl:'nl-NL',vi:'vi-VN'};
+const dictionaries = {en:EN,fr:{},nl:NL,vi:VI};
+let currentLanguage = 'en';
 export const getLanguage = () => currentLanguage;
 export const getLocale = () => locales[currentLanguage];
 export function setLanguage(language) {
-  const valid = value => Object.hasOwn(locales,value);
-  if (!valid(language)) {
-    try { language=localStorage.getItem(preference); } catch {}
-    currentLanguage=valid(language)?language:'fr';
-    return;
-  }
-  currentLanguage=language;
-  try { localStorage.setItem(preference,currentLanguage); } catch {}
+  currentLanguage = Object.hasOwn(locales,language) ? language : 'en';
 }
 export function t(source, values = {}) {
   const dictionary=dictionaries[currentLanguage];
@@ -980,7 +972,7 @@ export const PAGE = {
     "usageEyebrow": "Utiliser et interpréter",
     "usageTitle": "Un contrat clair pour apprendre",
     "privacyTitle": "Données et confidentialité",
-    "privacyCopy": "Les ateliers utilisent des données synthétiques. Les paramètres et notes restent en mémoire dans cet onglet ; ils disparaissent à la fermeture ou au rechargement. Les exports sont des fichiers locaux. Le laboratoire fonctionne sans traceur, compte ni clé API. Seul votre choix de langue est mémorisé localement si possible.",
+    "privacyCopy": "Les ateliers utilisent des données synthétiques. Les paramètres et notes restent en mémoire dans cet onglet ; ils disparaissent à la fermeture ou au rechargement. Les exports sont des fichiers locaux. Le laboratoire fonctionne sans traceur, compte ni clé API.",
     "authorityTitle": "De la mesure à la décision",
     "authorityCopy": "Chaque atelier explicite ses hypothèses, ses unités et ses critères. Le cas HCLM relie preuve, acteur habilité et capacité ; le cas FHIR contrôle quatre conditions d’un contrat local.",
     "footer": "<strong>Kim Phuc Tran · Master MIAS · Centrale Lille</strong><br>Laboratoire interactif en quatre langues. Notebooks en français et en anglais.",
@@ -1033,7 +1025,7 @@ export const PAGE = {
     "usageEyebrow": "Use and interpret",
     "usageTitle": "A clear contract for learning",
     "privacyTitle": "Data and privacy",
-    "privacyCopy": "The workshops use synthetic data. Parameters and notes stay in memory in this tab and disappear when it is closed or reloaded. Exports are local files. The laboratory runs without trackers, an account or an API key. Only your language preference is saved locally when available.",
+    "privacyCopy": "The workshops use synthetic data. Parameters and notes stay in memory in this tab and disappear when it is closed or reloaded. Exports are local files. The laboratory runs without trackers, an account or an API key.",
     "authorityTitle": "From measurement to decision",
     "authorityCopy": "Each workshop explains its assumptions, units and criteria. The HCLM case connects evidence, an authorised person and capacity; the FHIR case checks four conditions of a local contract.",
     "footer": "<strong>Kim Phuc Tran · MIAS Master’s · Centrale Lille</strong><br>Interactive lab in four languages. Notebooks in French and English.",
@@ -1086,7 +1078,7 @@ export const PAGE = {
     "usageEyebrow": "Sử dụng và diễn giải",
     "usageTitle": "Quy ước rõ ràng để học tập",
     "privacyTitle": "Dữ liệu và quyền riêng tư",
-    "privacyCopy": "Các bài thực hành dùng dữ liệu mô phỏng. Tham số và ghi chú chỉ tồn tại trong thẻ này và sẽ mất khi đóng hoặc tải lại. Tệp được xuất cục bộ. Giao diện ghi nhớ ngôn ngữ đã chọn trên thiết bị nếu được phép. Không dùng công cụ theo dõi, tài khoản hay khóa API.",
+    "privacyCopy": "Các bài thực hành dùng dữ liệu mô phỏng. Tham số và ghi chú chỉ tồn tại trong thẻ này và sẽ mất khi đóng hoặc tải lại. Tệp được xuất cục bộ. Không dùng công cụ theo dõi, tài khoản hay khóa API.",
     "authorityTitle": "Từ phép đo đến quyết định",
     "authorityCopy": "Mỗi bài trình bày giả định, đơn vị và tiêu chí. HCLM kết nối bằng chứng, người có thẩm quyền và năng lực xử lý. FHIR kiểm tra bốn điều kiện của quy ước cục bộ.",
     "footer": "<strong>Kim Phuc Tran · Thạc sĩ MIAS · Centrale Lille</strong><br>Bài thực hành tương tác bằng bốn ngôn ngữ. Notebook có bản tiếng Pháp và tiếng Anh.",
@@ -1139,7 +1131,7 @@ export const PAGE = {
     "usageEyebrow": "Gebruiken en interpreteren",
     "usageTitle": "Duidelijke afspraken om te leren",
     "privacyTitle": "Gegevens en privacy",
-    "privacyCopy": "De practica gebruiken gesimuleerde gegevens. Parameters en notities blijven in dit tabblad tot je het sluit of herlaadt. Exports zijn lokale bestanden. Je taalkeuze wordt waar mogelijk lokaal onthouden. Er zijn geen trackers, accounts of API-sleutels nodig.",
+    "privacyCopy": "De practica gebruiken gesimuleerde gegevens. Parameters en notities blijven in dit tabblad tot je het sluit of herlaadt. Exports zijn lokale bestanden. Er zijn geen trackers, accounts of API-sleutels nodig.",
     "authorityTitle": "Van meting naar beslissing",
     "authorityCopy": "Elk practicum licht aannames, eenheden en criteria toe. HCLM verbindt bewijs, een bevoegd persoon en capaciteit. FHIR controleert vier lokale voorwaarden.",
     "footer": "<strong>Kim Phuc Tran · Master MIAS · Centrale Lille</strong><br>Interactieve practica in vier talen. Notebooks in het Frans en Engels.",
