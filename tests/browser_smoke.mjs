@@ -12,6 +12,9 @@ const failed=[];page.on('response',r=>{if(r.status()>=400)failed.push(`${r.statu
 await page.goto(base,{waitUntil:'networkidle'});
 await page.waitForSelector('#case-1:not([hidden])');
 assert.equal(await page.locator('[role=tab]').count(),5);
+assert.deepEqual(await page.locator('#language option').evaluateAll(options=>options.map(o=>o.value)),['en','fr','nl','vi']);
+assert.equal(await page.locator('html').getAttribute('lang'),'en');
+assert.equal(await page.locator('#language').inputValue(),'en');
 assert.equal(await page.locator('#notebook-grid a[href*="/blob/master/notebooks/"]').count(),5);
 assert.equal(await page.locator('#books-catalogue .catalogue-item').count(),26);
 assert.equal(await page.locator('#legal-content .catalogue-item').count(),30);
@@ -19,6 +22,16 @@ await page.screenshot({path:path.join(output,'desktop_overview.png'),fullPage:fa
 await page.locator('#tab-case-1').focus();await page.keyboard.press('ArrowRight');
 assert.equal(await page.locator('#tab-case-2').getAttribute('aria-selected'),'true');
 await page.locator('#c2-prevalence').fill('10');await page.locator('#c2-prevalence').blur();
+assert.match(await page.locator('#results-2 .metric .value').first().innerText(),/66\.7/);
+await page.locator('#note-2').fill('Review the denominator');
+for (const lang of ['fr','nl','vi','en','fr']) {
+ await page.selectOption('#language',lang);
+ assert.equal(await page.locator('html').getAttribute('lang'),lang);
+ assert.equal(new URL(page.url()).searchParams.get('lang'),lang);
+ assert.equal(await page.locator('#tab-case-2').getAttribute('aria-selected'),'true');
+ assert.equal(await page.locator('#c2-prevalence').inputValue(),'10');
+ assert.equal(await page.locator('#note-2').inputValue(),'Review the denominator');
+}
 assert.match(await page.locator('#results-2 .metric .value').first().innerText(),/66,7/);
 await page.locator('[data-reset="2"]').click();
 assert.match(await page.locator('#results-2 .metric .value').first().innerText(),/15,4/);

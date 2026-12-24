@@ -1,6 +1,6 @@
 # IoT and Mobile Applications for Smart Healthcare
 
-**English** · [Français](README.md)
+**English** · [Français](README.fr.md) · [Nederlands](README.nl.md) · [Tiếng Việt](README.vi.md)
 
 ## A teaching laboratory for the MIAS Master’s at Centrale Lille
 
